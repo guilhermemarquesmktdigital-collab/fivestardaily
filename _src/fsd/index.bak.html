@@ -390,7 +390,7 @@ var T={
   disclaimer:"Site de fã não oficial. Sem ligação com a Rockstar Games ou a Take-Two Interactive.",
   keys:"Use as setas para navegar no menu e Enter para abrir.",soon:"Esta seção abre na versão 1.",timeOfDay:"Hora do dia"}
 };
-var lang=store.get('lang')||((navigator.language||'en').slice(0,2));
+var lang=((location.pathname.match(/^\/(es|pt)\//)||[])[1])||store.get('lang')||((navigator.language||'en').slice(0,2));
 if(!T[lang]) lang='en';
 function applyLang(l){
   lang=l; store.set('lang',l); document.documentElement.lang=l==='pt'?'pt-BR':l;

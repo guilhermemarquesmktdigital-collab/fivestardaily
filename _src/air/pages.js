@@ -135,9 +135,9 @@ var MAPPINS=[["collect", 370, 140], ["collect", 358, 453], ["collect", 538, 453]
 /* ---------- routing: real paths on the live site (/guides/pre-load/), #hash in a local preview file ---------- */
 var BASE=(document.querySelector('meta[name="fsd-base"]')||{}).content||'/';
 var PATHMODE=/^https?:$/.test(location.protocol)&&!!document.querySelector('meta[name="fsd-base"]');
-function pathFor(h){if(!PATHMODE)return h?'#'+h:'#';if(!h)return BASE;if(/^g-/.test(h))return BASE+'guides/'+h.slice(2)+'/';if(/^n-/.test(h))return BASE+'news/'+h.slice(2)+'/';return BASE+h+'/';}
+function pathFor(h){if(!PATHMODE)return h?'#'+h:'#';if(!h)return BASE;var LP=lang==='en'?'':lang+'/';if(/^g-/.test(h))return BASE+LP+'guides/'+h.slice(2)+'/';if(/^n-/.test(h))return BASE+LP+'news/'+h.slice(2)+'/';return BASE+h+'/';}
 function routeFromLocation(){
-  if(PATHMODE){var p=decodeURIComponent(location.pathname);if(p.indexOf(BASE)===0)p=p.slice(BASE.length);p=p.replace(/^\/+|\/+$/g,'').replace(/index\.html$/,'');
+  if(PATHMODE){var p=decodeURIComponent(location.pathname);if(p.indexOf(BASE)===0)p=p.slice(BASE.length);p=p.replace(/^\/+|\/+$/g,'').replace(/^(es|pt)\//,'').replace(/index\.html$/,'');
     var m=p.match(/^(guides|news)\/([\w-]+)$/);if(m)return (m[1]==='guides'?'g-':'n-')+m[2];return p;}
   try{return (location.hash||'').slice(1)}catch(e){return ''}}
 var route=routeFromLocation();

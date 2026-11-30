@@ -41,24 +41,26 @@ FAV = '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.o
 ARTS = {('guides/' + g['slug']): ('2026-11-13', g['title']['en'], g['lede']['en']) for g in C['GUIDES']}
 MOD = {('guides/' + x['slug']): (x.get('upd') or '2026-11-13') for x in C['GUIDES']}
 ARTS.update({('news/' + n['slug']): (n['date'][:10], n['title']['en'], re.sub('<[^>]+>', '', n['body']['en'])[:200]) for n in C['NEWS']})
-def jsonld(path, url, title, desc):
+def jsonld(path, url, title, desc, lang='en'):
     org = {'@type': 'Organization', 'name': 'Five Star Daily', 'url': origin + base, 'email': C['EMAIL'], 'sameAs': ['https://www.instagram.com/fivestardaily.news/']}
     if not path:
         d = [{'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'Five Star Daily', 'url': origin + base, 'description': desc, 'inLanguage': ['en', 'es', 'pt-BR'], 'publisher': org}, dict(org, **{'@context': 'https://schema.org'})]
     elif path in ARTS:
         date, h, ab = ARTS[path]
-        d = [{'@context': 'https://schema.org', '@type': 'NewsArticle' if path.startswith('news/') else 'Article', 'headline': h, 'description': ab, 'datePublished': date, 'dateModified': MOD.get(path, date), 'image': origin + base + 'img/og/' + (path.replace('/', '-') if os.path.exists(f'{SC}/air/og/{path.replace(chr(47), chr(45))}.jpg') else 'default') + '.jpg', 'url': url, 'mainEntityOfPage': url, 'inLanguage': 'en', 'author': org, 'publisher': org, 'about': {'@type': 'VideoGame', 'name': 'Grand Theft Auto VI'}}]
+        if lang != 'en': h = title.split(' | ')[0]; ab = desc
+        d = [{'@context': 'https://schema.org', '@type': 'NewsArticle' if path.startswith('news/') else 'Article', 'headline': h, 'description': ab, 'datePublished': date, 'dateModified': MOD.get(path, date), 'image': origin + base + 'img/og/' + (path.replace('/', '-') if os.path.exists(f'{SC}/air/og/{path.replace(chr(47), chr(45))}.jpg') else 'default') + '.jpg', 'url': url, 'mainEntityOfPage': url, 'inLanguage': ('pt-BR' if lang == 'pt' else lang), 'author': org, 'publisher': org, 'about': {'@type': 'VideoGame', 'name': 'Grand Theft Auto VI'}}]
     else:
         d = [{'@context': 'https://schema.org', '@type': 'WebPage', 'name': title, 'description': desc, 'url': url, 'isPartOf': {'@type': 'WebSite', 'name': 'Five Star Daily', 'url': origin + base}}]
+    pfx = (lang + '/') if lang != 'en' else ''
     if path:
         _parts = path.split('/')
-        _names = {'guides': 'Guides', 'news': 'News'}
-        _items = [{'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': origin + base}]
+        _names = {'guides': {'en': 'Guides', 'es': 'Guías', 'pt': 'Guias'}[lang], 'news': {'en': 'News', 'es': 'Noticias', 'pt': 'Notícias'}[lang]}
+        _items = [{'@type': 'ListItem', 'position': 1, 'name': 'Home', 'item': origin + base + pfx}]
         _acc = ''
         for _i, _p in enumerate(_parts):
             _acc += _p + '/'
             _nm = _names.get(_p) if _i < len(_parts) - 1 else (title.split(' | ')[0])
-            _items.append({'@type': 'ListItem', 'position': _i + 2, 'name': _nm or _p.replace('-', ' ').title(), 'item': origin + base + _acc})
+            _items.append({'@type': 'ListItem', 'position': _i + 2, 'name': _nm or _p.replace('-', ' ').title(), 'item': origin + base + pfx + _acc})
         d.append({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': _items})
     return ''.join('<script type="application/ld+json">' + json.dumps(x, ensure_ascii=False) + '</script>\n' for x in d)
 
@@ -75,31 +77,46 @@ def _srcs(keys):
 def _shell(back, backlabel, kicker, title, lede, meta, body):
     return ('<div class="pg-head"><a class="back" href="%s">&larr; %s</a></div><article class="panel art"><p class="kick">%s</p><h1>%s</h1>%s<p class="meta">%s</p><div class="prose">%s</div></article>'
             % (back, _esc(backlabel), _esc(kicker), _esc(title), ('<p class="lede">%s</p>' % _esc(lede)) if lede else '', meta, body))
-def prerender(path):
-    """Static English copy of guide/news/site pages so crawlers see the text without running JS. The app replaces it on load."""
+UIL = {'en': dict(byus='Written by Five Star Daily', upd='Updated', mn='min read', src='Sources', gd='Guides', nw='Today\u2019s news', more='More guides', ours='Our summary', rf='Read the full story at', menu='Menu'),
+       'es': dict(byus='Escrito por Five Star Daily', upd='Actualizado', mn='min de lectura', src='Fuentes', gd='Guías', nw='Noticias de hoy', more='Más guías', ours='Nuestro resumen', rf='Lee la nota completa en', menu='Menú'),
+       'pt': dict(byus='Escrito pelo Five Star Daily', upd='Atualizado', mn='min de leitura', src='Fontes', gd='Guias', nw='Notícias de hoje', more='Mais guias', ours='Nosso resumo', rf='Leia a matéria completa em', menu='Menu')}
+def hreflangs(path):
+    if path not in ARTS: return ''
+    out_ = ''.join('<link rel="alternate" hreflang="%s" href="%s">\n' % (h, origin + base + p + path + '/') for h, p in (('en', ''), ('es', 'es/'), ('pt-BR', 'pt/')))
+    return out_ + '<link rel="alternate" hreflang="x-default" href="%s">\n' % (origin + base + path + '/')
+def _links(body, pfx):
+    body = re.sub(r'href="#g-([\w-]+)"', lambda m: 'href="%s%sguides/%s/"' % (base, pfx, m.group(1)), body)
+    body = re.sub(r'href="#n-([\w-]+)"', lambda m: 'href="%s%snews/%s/"' % (base, pfx, m.group(1)), body)
+    return re.sub(r'href="#(map|checklist|live|videos|news|guides|about|contact|privacy|terms)"', lambda m: 'href="%s%s/"' % (base, m.group(1)), body)
+def prerender(path, lang='en'):
+    """Static copy of guide/news/site pages so crawlers see the text without running JS. The app replaces it on load."""
+    U = UIL[lang]; pfx = (lang + '/') if lang != 'en' else ''
     parts = path.split('/')
     if parts[0] == 'guides' and len(parts) == 2:
         g = next((x for x in C['GUIDES'] if x['slug'] == parts[1]), None)
         if not g: return ''
-        rel = ''.join('<li><a href="%sguides/%s/">%s</a></li>' % (base, x['slug'], _esc(x['title']['en'])) for x in C['GUIDES'] if x['slug'] != g['slug'] and x.get('cat') == g.get('cat'))[:2400]
-        more = ('<h2 class="sub2">More guides</h2><ul>' + rel + '</ul>') if rel else ''
-        return _shell(base + 'guides/', 'Guides', 'Written by Five Star Daily', g['title']['en'], g['lede']['en'], 'Updated %s &middot; %s min read' % (g.get('upd') or '2026-11-13', g['mins']), g['body']['en'] + _srcs(g['src']) + more)
+        rel = ''.join('<li><a href="%s%sguides/%s/">%s</a></li>' % (base, pfx, x['slug'], _esc(x['title'][lang])) for x in C['GUIDES'] if x['slug'] != g['slug'] and x.get('cat') == g.get('cat'))
+        more = ('<h2 class="sub2">%s</h2><ul>%s</ul>' % (U['more'], rel)) if rel else ''
+        srcs = '<aside class="srcs"><h3>%s</h3><ul>' % U['src'] + ''.join('<li><a href="%s" target="_blank" rel="noopener">%s &#8599;</a></li>' % (C['S'][k][1], _esc(C['S'][k][0])) for k in g['src']) + '</ul></aside>'
+        return _shell(base + pfx + 'guides/', U['gd'], U['byus'], g['title'][lang], g['lede'][lang], '%s %s &middot; %s %s' % (U['upd'], g.get('upd') or '2026-11-13', g['mins'], U['mn']), _links(g['body'][lang], pfx) + srcs + more)
     if parts[0] == 'news' and len(parts) == 2:
         n = next((x for x in C['NEWS'] if x['slug'] == parts[1]), None)
         if not n: return ''
         first = C['S'][n['src'][0]]
-        return _shell(base + 'news/', 'Today\u2019s news', 'Our summary', n['title']['en'], '', n['date'][:10], n['body']['en'] + '<p><a class="btn" href="%s" target="_blank" rel="noopener">Read the full story at %s &#8599;</a></p>' % (first[1], _esc(first[0].split(':')[0])) + _srcs(n['src']))
-    if path in C['PAGES']:
+        srcs = '<aside class="srcs"><h3>%s</h3><ul>' % U['src'] + ''.join('<li><a href="%s" target="_blank" rel="noopener">%s &#8599;</a></li>' % (C['S'][k][1], _esc(C['S'][k][0])) for k in n['src']) + '</ul></aside>'
+        return _shell(base + pfx + 'news/', U['nw'], U['ours'], n['title'][lang], '', n['date'][:10], _links(n['body'][lang], pfx) + '<p><a class="btn" href="%s" target="_blank" rel="noopener">%s %s &#8599;</a></p>' % (first[1], U['rf'], _esc(first[0].split(':')[0])) + srcs)
+    if path in C['PAGES'] and lang == 'en':
         x = C['PAGES'][path]
-        return _shell(base, 'Menu', 'Five Star Daily', x['title']['en'], '', '', x['body']['en'])
+        return _shell(base, U['menu'], 'Five Star Daily', x['title']['en'], '', '', _links(x['body']['en'], ''))
     return ''
-def page_html(path, title, desc, robots_noindex=False):
-    url = origin + base + (path + '/' if path else '')
+def page_html(path, title, desc, robots_noindex=False, lang='en'):
+    pfx = (lang + '/') if lang != 'en' else ''
+    url = origin + base + pfx + (path + '/' if path else '')
     head = (f'<meta name="fsd-base" content="{base}">\n'
             f'<link rel="canonical" href="{url}">\n'
             f'<meta property="og:type" content="website">\n<meta property="og:site_name" content="Five Star Daily">\n'
             f'<meta property="og:title" content="{html.escape(title)}">\n<meta property="og:description" content="{html.escape(desc)}">\n'
-            f'<meta property="og:url" content="{url}">\n<link rel="alternate" type="application/rss+xml" title="Five Star Daily" href="/rss.xml">\n' + ogimg(path, title) + FAV + '\n' + jsonld(path, url, title, desc)
+            f'<meta property="og:url" content="{url}">\n<link rel="alternate" type="application/rss+xml" title="Five Star Daily" href="/rss.xml">\n' + ogimg(path, title) + FAV + '\n' + hreflangs(path) + jsonld(path, url, title, desc, lang)
             + ('<meta name="robots" content="noindex, nofollow">\n' if (noindex or robots_noindex) else ''))
     s = re.sub(r'<title>.*?</title>', '<title>' + html.escape(title) + '</title>', src, count=1, flags=re.S)
     s = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="' + html.escape(desc) + '">', s, count=1)
@@ -113,7 +130,8 @@ def page_html(path, title, desc, robots_noindex=False):
         s = s.replace('__LATEST__', '')
     if path == '':
       s = s.replace('<span class="logo">Five Star Daily</span>', '<h1 class="logo" style="margin:0 0 -.16em">Five Star Daily<span style="position:absolute;left:-9999px">: GTA 6 news, videos, live streams and guides</span></h1>', 1)
-    _pre = prerender(path)
+    _pre = prerender(path, lang)
+    if lang != 'en': s = s.replace('<html lang="en">', '<html lang="%s">' % ('pt-BR' if lang == 'pt' else lang), 1)
     if _pre:
         s = s.replace('<main class="page" data-page aria-live="polite">', '<main class="page" data-page aria-live="polite">' + _pre, 1)
         s = s.replace('<body class="', '<body class="inner ', 1)
@@ -136,14 +154,32 @@ for path, title, desc in pages:
     d = os.path.join(out, path)
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, 'index.html'), 'w').write(page_html(path, title, desc))
+for _l in ('es', 'pt'):
+    for g_ in C['GUIDES']:
+        _p = 'guides/' + g_['slug']; d = os.path.join(out, _l, _p); os.makedirs(d, exist_ok=True)
+        open(os.path.join(d, 'index.html'), 'w').write(page_html(_p, g_['title'][_l] + ' | Five Star Daily', g_['lede'][_l], lang=_l))
+    for n_ in C['NEWS']:
+        _p = 'news/' + n_['slug']; d = os.path.join(out, _l, _p); os.makedirs(d, exist_ok=True)
+        _ds = re.sub('<[^>]+>', '', n_['body'][_l]).strip()
+        open(os.path.join(d, 'index.html'), 'w').write(page_html(_p, n_['title'][_l] + ' | Five Star Daily', _ds[:155].rsplit(' ', 1)[0] + '…' if len(_ds) > 158 else _ds, lang=_l))
 open(out + '/404.html', 'w').write(page_html('', HOME_T, HOME_D, True))
 open(out + '/.nojekyll', 'w').write('')
 K = open(SC + '/air/indexnow.key').read().strip()
 open(f'{out}/{K}.txt', 'w').write(K)
 # indexnow
 if not noindex:
-    urls = ''.join(f'<url><loc>{origin}{base}{p + "/" if p else ""}</loc>' + (f'<lastmod>{MOD.get(p) or (ARTS[p][0] if p in ARTS else TODAY)}</lastmod>' if (p in ARTS or p in ('', 'live', 'videos', 'news', 'guides')) else '') + '</url>' for p, _, _ in pages) + ''.join(f'<url><loc>{origin}{base}{c}</loc><lastmod>{TODAY}</lastmod></url>' for c in ('chat/', 'chat/es/', 'chat/pt/', 'today/', 'today/es/', 'today/pt/'))
-    open(out + '/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + urls + '</urlset>\n')
+    def _alt(p):
+        return ''.join('<xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (h, origin + base + q + p + '/') for h, q in (('en', ''), ('es', 'es/'), ('pt-BR', 'pt/'))) + '<xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % (origin + base + p + '/')
+    def _u(loc, p=None, lm=None, alt=False):
+        return '<url><loc>%s</loc>%s%s</url>' % (loc, ('<lastmod>%s</lastmod>' % lm) if lm else '', _alt(p) if alt else '')
+    urls = ''
+    for p, _, _ in pages:
+        lm = MOD.get(p) or (ARTS[p][0] if p in ARTS else TODAY) if (p in ARTS or p in ('', 'live', 'videos', 'news', 'guides')) else None
+        urls += _u(origin + base + (p + '/' if p else ''), p, lm, p in ARTS)
+        if p in ARTS:
+            for _l in ('es', 'pt'): urls += _u(origin + base + _l + '/' + p + '/', p, lm, True)
+    urls += ''.join(_u(origin + base + c, lm=TODAY) for c in ('chat/', 'chat/es/', 'chat/pt/', 'today/', 'today/es/', 'today/pt/'))
+    open(out + '/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">' + urls + '</urlset>\n')
     llms = ['# Five Star Daily', '', '> Unofficial fan site about Grand Theft Auto VI (GTA 6). Live streams, new videos, daily news with our own summaries, guides in English, Spanish and Portuguese. Not affiliated with Rockstar Games or Take-Two Interactive.', '', '## Guides']
     llms += [f'- [{g["title"]["en"]}]({origin}{base}guides/{g["slug"]}/): {g["lede"]["en"]}' for g in C['GUIDES']]
     llms += ['', '## News (our summaries)'] + [f'- [{n["title"]["en"]}]({origin}{base}news/{n["slug"]}/)' for n in C['NEWS']]
