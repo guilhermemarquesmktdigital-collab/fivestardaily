@@ -3,6 +3,8 @@
 S4 = {
  'pcg_pc': ['PC Gamer: When the heck is GTA 6 going to release on PC?', 'https://pcgamer.com/games/grand-theft-auto/gta-6-pc-release-date/'],
  'bb_patch': ['Beebom: GTA 6 patch notes and updates tracker', 'https://beebom.com/gta-6-patch-notes-updates-tracker/'],
+ 'ps_patch1003': ['Push Square: GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here', 'https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here'],
+ 'rs_tu930': ['Rockstar Support: GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)', 'https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s'],
  'tr_80h': ['TechRadar: GTA 6 can take up to 80 hours to beat, Rockstar confirms', 'https://techradar.com/gaming/gta-6-will-be-a-massive-game-and-rockstars-longest-yet-as-the-studio-confirms-it-can-take-up-to-80-hours-to-beat'],
  'tpu_rev': ['TechPowerUp: GTA 6 review roundup, 99 on Metacritic and 118 perfect scores', 'https://www.techpowerup.com/354998/gta-6-review-roundup-99-on-metacritic-and-118-perfect-scores'],
  'jj_size': ['Just Jared: GTA 6 download size and storage on PS5 and Xbox', 'https://www.justjared.com/2026/11/17/gta-6-download-size-storage-ps5-xbox-preload/'],
@@ -35,29 +37,35 @@ g('gta-6-pc-release-date', 3, ['pcg_pc'],
 <h2>O que fazer agora</h2><p>Desconfie de qualquer site, vídeo ou loja que diga ter data de PC ou venda uma "chave para PC". Até a Rockstar anunciar nos canais dela, é informação não confirmada. Vamos atualizar esta página no dia em que isso mudar.</p>"""},
  upd='2026-11-25')
 
-g('gta-6-patch-notes', 3, ['bb_patch'],
+g('gta-6-patch-notes', 3, ['rs_tu930', 'ps_patch1003', 'bb_patch'],
  {'en': 'GTA 6 patch notes: every update so far and what it fixed',
   'es': 'Notas de parche de GTA 6: todas las actualizaciones hasta ahora y qué corrigieron',
   'pt': 'Notas de atualização de GTA 6: todos os patches até agora e o que corrigiram'},
- {'en': 'Three updates in ten days. Here is each version, its size and what Rockstar said it changed.',
-  'es': 'Tres actualizaciones en diez días. Aquí va cada versión, su tamaño y lo que Rockstar dijo que cambió.',
-  'pt': 'Três atualizações em dez dias. Veja cada versão, o tamanho e o que a Rockstar disse que mudou.'},
- {'en': """<h2>Latest: 01.002.002 (November 23)</h2><p>Size: about <strong>604 MB on PS5</strong> and <strong>1.6 GB on Xbox Series X|S</strong>. It is the first update with real patch notes. Rockstar says it fixes:</p>
+ {'en': 'Four updates since launch week. Here is each version, its size and what Rockstar said it changed.',
+  'es': 'Cuatro actualizaciones desde la semana de lanzamiento. Aquí va cada versión, su tamaño y lo que Rockstar dijo que cambió.',
+  'pt': 'Quatro atualizações desde a semana de lançamento. Veja cada versão, o tamanho e o que a Rockstar disse que mudou.'},
+ {'en': """<h2>Latest: 1.003.000 (November 30)</h2><p>Rockstar's support notes call it <strong>Title Update 930.087.001</strong> for PS5 and Xbox Series X|S. Push Square lists it as 1.003.000, about <strong>1.18 GB on PS5</strong> and <strong>2.34 GB on Xbox</strong>, rolling out in waves over about six hours. It has the longest official notes so far. Highlights:</p>
+<ul><li>Many fixes for issues blocking story progress in every chapter</li><li>Many crash fixes</li><li>Weather getting stuck or changing very fast</li><li>Wrong frame rate on Xbox Series X|S after resuming the game</li><li>Being stuck in first-person view after using the phone</li><li>Time of day stuck in Chapter 2</li><li>Black screens, missing or out-of-sync audio, and "unable to autosave" warnings</li><li>Plus fixes for the Wanted system, NPCs, vehicles, stores, graphics and the UI</li></ul>
+<h2>01.002.002 (November 23)</h2><p>Size: about <strong>604 MB on PS5</strong> and <strong>1.6 GB on Xbox Series X|S</strong>. It is the first update with real patch notes. Rockstar says it fixes:</p>
 <ul><li>Crashes</li><li>Weather getting stuck for long periods</li><li>Autosave failures</li><li>Phone calls not triggering, including story and mission calls</li><li>Being unable to lose a Wanted Level</li><li>The deadlift bar in the Gym</li><li>Partners not handing over bags for fences</li></ul>
 <h2>Earlier updates</h2><ul><li><strong>01.002.001 (November 16):</strong> about 603 MB on PS5 and 1.59 GB on Xbox. No official patch notes.</li><li><strong>01.002.000 (November 13):</strong> about 1.07 GB on both consoles. No official patch notes, and it showed up as "No Title" on PS5.</li></ul>
 <h2>Good to know</h2><p>PS5 system software 26.07-14.23.00, released November 17, is not a GTA 6 patch, but it is now required to play GTA 6 on PS5. If the game will not start, update the console first.</p>
 <p>We update this page whenever a new version appears with official notes.</p>""",
-  'es': """<h2>La última: 01.002.002 (23 de noviembre)</h2><p>Tamaño: unos <strong>604 MB en PS5</strong> y <strong>1,6 GB en Xbox Series X|S</strong>. Es la primera con notas de parche reales. Rockstar dice que corrige:</p>
+  'es': """<h2>La última: 1.003.000 (30 de noviembre)</h2><p>Las notas de soporte de Rockstar la llaman <strong>Title Update 930.087.001</strong> para PS5 y Xbox Series X|S. Push Square la identifica como 1.003.000, con unos <strong>1,18 GB en PS5</strong> y <strong>2,34 GB en Xbox</strong>, distribuida por fases durante unas seis horas. Trae las notas oficiales más largas hasta ahora. Lo más destacado:</p>
+<ul><li>Muchos arreglos para fallos que bloqueaban el avance de la historia en todos los capítulos</li><li>Muchos arreglos de cierres inesperados</li><li>El clima que se atascaba o cambiaba muy rápido</li><li>Tasa de fotogramas incorrecta en Xbox Series X|S al reanudar el juego</li><li>Quedarse atrapado en primera persona tras usar el teléfono</li><li>La hora del día atascada en el Capítulo 2</li><li>Pantallas negras, audio ausente o desincronizado y avisos de "no se puede autoguardar"</li><li>Además, arreglos en el sistema de búsqueda, NPC, vehículos, tiendas, gráficos e interfaz</li></ul>
+<h2>01.002.002 (23 de noviembre)</h2><p>Tamaño: unos <strong>604 MB en PS5</strong> y <strong>1,6 GB en Xbox Series X|S</strong>. Es la primera con notas de parche reales. Rockstar dice que corrige:</p>
 <ul><li>Cierres inesperados</li><li>El clima atascado durante mucho tiempo</li><li>Fallos del autoguardado</li><li>Llamadas que no se activaban, incluidas las de historia y misiones</li><li>No poder perder el nivel de búsqueda</li><li>La barra de peso muerto del gimnasio</li><li>Socios que no entregaban las bolsas en las ventas a receptadores</li></ul>
 <h2>Actualizaciones anteriores</h2><ul><li><strong>01.002.001 (16 de noviembre):</strong> unos 603 MB en PS5 y 1,59 GB en Xbox. Sin notas oficiales.</li><li><strong>01.002.000 (13 de noviembre):</strong> unos 1,07 GB en ambas consolas. Sin notas oficiales; en PS5 apareció como "No Title".</li></ul>
 <h2>Conviene saber</h2><p>El software de sistema de PS5 26.07-14.23.00, del 17 de noviembre, no es un parche de GTA 6, pero ahora es obligatorio para jugar GTA 6 en PS5. Si el juego no abre, actualiza primero la consola.</p>
 <p>Actualizamos esta página cuando aparezca una versión nueva con notas oficiales.</p>""",
-  'pt': """<h2>A mais recente: 01.002.002 (23 de novembro)</h2><p>Tamanho: cerca de <strong>604 MB no PS5</strong> e <strong>1,6 GB no Xbox Series X|S</strong>. É a primeira com notas de atualização de verdade. A Rockstar diz que corrige:</p>
+  'pt': """<h2>A mais recente: 1.003.000 (30 de novembro)</h2><p>As notas de suporte da Rockstar a chamam de <strong>Title Update 930.087.001</strong> para PS5 e Xbox Series X|S. O Push Square a identifica como 1.003.000, com cerca de <strong>1,18 GB no PS5</strong> e <strong>2,34 GB no Xbox</strong>, liberada em etapas ao longo de umas seis horas. Tem as notas oficiais mais longas até agora. Destaques:</p>
+<ul><li>Várias correções para problemas que travavam o avanço da história em todos os capítulos</li><li>Várias correções de travamentos</li><li>Clima que ficava preso ou mudava rápido demais</li><li>Taxa de quadros errada no Xbox Series X|S ao retomar o jogo</li><li>Ficar preso na visão em primeira pessoa depois de usar o celular</li><li>Hora do dia presa no Capítulo 2</li><li>Telas pretas, áudio ausente ou fora de sincronia e avisos de "não foi possível salvar"</li><li>Além de correções no sistema de procurado, NPCs, veículos, lojas, gráficos e interface</li></ul>
+<h2>01.002.002 (23 de novembro)</h2><p>Tamanho: cerca de <strong>604 MB no PS5</strong> e <strong>1,6 GB no Xbox Series X|S</strong>. É a primeira com notas de atualização de verdade. A Rockstar diz que corrige:</p>
 <ul><li>Travamentos</li><li>Clima preso por muito tempo</li><li>Falhas no salvamento automático</li><li>Ligações que não tocavam, incluindo as da história e das missões</li><li>Não conseguir perder o nível de procurado</li><li>A barra do levantamento terra na academia</li><li>Parceiros que não entregavam as sacolas nas vendas para receptadores</li></ul>
 <h2>Atualizações anteriores</h2><ul><li><strong>01.002.001 (16 de novembro):</strong> cerca de 603 MB no PS5 e 1,59 GB no Xbox. Sem notas oficiais.</li><li><strong>01.002.000 (13 de novembro):</strong> cerca de 1,07 GB nos dois consoles. Sem notas oficiais; no PS5 apareceu como "No Title".</li></ul>
 <h2>Bom saber</h2><p>O software de sistema do PS5 26.07-14.23.00, de 17 de novembro, não é patch do GTA 6, mas agora é obrigatório para jogar GTA 6 no PS5. Se o jogo não abrir, atualize o console primeiro.</p>
 <p>Atualizamos esta página sempre que sair uma versão nova com notas oficiais.</p>"""},
- upd='2026-11-25')
+ upd='2026-11-30')
 
 g('how-long-to-beat-gta-6', 3, ['tr_80h'],
  {'en': 'How long is GTA 6? Story length and what Rockstar said',

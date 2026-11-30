@@ -151,6 +151,22 @@
   "gr_handsfull": [
    "GamesRadar+: GTA 6 took so long partly because Rockstar \"took months\" to animate characters with their hands full",
    "https://www.gamesradar.com/games/grand-theft-auto/gta-6-took-so-long-partly-because-rockstar-took-months-to-animate-characters-with-their-hands-full-but-darn-it-it-matters/"
+  ],
+  "ps_patch1003": [
+   "Push Square: GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here",
+   "https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here"
+  ],
+  "rs_tu930": [
+   "Rockstar Support: GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)",
+   "https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s"
+  ],
+  "kt_patch2": [
+   "Kotaku: GTA 6's Second Patch Is A Colossal Collection Of Vital Fixes",
+   "https://kotaku.com/gta6-grand-theft-auto-vi-patch-notes-game-crashes-mission-bugs-2001001865"
+  ],
+  "kt_billboard": [
+   "Kotaku: Grand Theft Auto 6's Album Is The First Gaming Soundtrack To Reach No 1 On The Billboard Top 200",
+   "https://kotaku.com/grand-theft-auto-vi-gta6-billboard-top-200-album-soundtrack-2001001730"
   ]
  },
  "NEWS": [
@@ -673,6 +689,46 @@
     "en": "<p>One of GTA 6's quieter details is how Jason and Lucia move when they are carrying things, from food and drinks to a bag of cash. Mike Jones, Rockstar's director of animation, told GamesRadar+ that these situations took a long time to get right. If her hands are busy, Lucia might turn around and push a door open with her hip instead. In his words, it \"took months of development, but it matters.\"</p><p>In a follow-up post on Bluesky, Jones explained that the team built three versions of every item interaction: one with both hands free, one with only the right hand free, and one with only the left. He called it a lot of extra work, but said that once every interaction could handle each case, the game's logic became much simpler. Some of these animations are also reused when the pair crouch.</p>",
     "es": "<p>Uno de los detalles más discretos de GTA 6 es cómo se mueven Jason y Lucia cuando llevan algo encima, desde comida y bebida hasta una bolsa de dinero. Mike Jones, director de animación de Rockstar, contó a GamesRadar+ que dar con estas situaciones llevó mucho tiempo. Si tiene las manos ocupadas, Lucia puede girarse y abrir una puerta empujándola con la cadera. Según Jones, costó meses de desarrollo, pero valió la pena.</p><p>En una publicación posterior en Bluesky, Jones explicó que el equipo creó tres versiones de cada interacción con objetos: una con las dos manos libres, otra con solo la mano derecha libre y otra con solo la izquierda. Reconoció que fue mucho trabajo extra, pero dijo que, una vez que cada interacción podía resolver todos los casos, la lógica del juego se volvió mucho más sencilla. Algunas de estas animaciones también se reutilizan cuando la pareja se agacha.</p>",
     "pt": "<p>Um dos detalhes mais discretos de GTA 6 é o jeito como Jason e Lucia se movem quando estão carregando algo, de comida e bebida a uma bolsa de dinheiro. Mike Jones, diretor de animação da Rockstar, contou ao GamesRadar+ que acertar essas situações levou muito tempo. Com as mãos ocupadas, Lucia pode se virar e abrir uma porta empurrando com o quadril. Segundo Jones, foram meses de desenvolvimento, mas fez diferença.</p><p>Em uma publicação depois no Bluesky, Jones explicou que a equipe criou três versões de cada interação com objetos: uma com as duas mãos livres, outra só com a mão direita livre e outra só com a esquerda. Ele admitiu que deu muito trabalho a mais, mas disse que, quando cada interação passou a dar conta de todos os casos, a lógica do jogo ficou bem mais simples. Algumas dessas animações também são reaproveitadas quando a dupla se agacha.</p>"
+   }
+  },
+  {
+   "slug": "gta-6-patch-1-003-000-story-blockers-crashes",
+   "date": "2026-11-30T10:30:00Z",
+   "cat": "official",
+   "src": [
+    "ps_patch1003",
+    "rs_tu930",
+    "kt_patch2"
+   ],
+   "guide": "gta-6-patch-notes",
+   "title": {
+    "en": "GTA 6 patch 1.003 is out with a long list of story and crash fixes",
+    "es": "Llega el parche 1.003 de GTA 6 con una larga lista de arreglos de historia y cierres",
+    "pt": "Sai o patch 1.003 de GTA 6 com uma longa lista de correções de história e travamentos"
+   },
+   "body": {
+    "en": "<p>GTA 6 received a new update on November 30 for PS5 and Xbox Series X|S. Push Square lists it as version 1.003.000, while Rockstar's own support notes call it Title Update 930.087.001. Per Push Square, the download is about 1.18 GB on PS5 and 2.34 GB on Xbox, and it is rolling out in waves over roughly six hours.</p><p>This time Rockstar published detailed notes. The headline items are fixes for many issues that blocked story progress across every chapter, plus a large batch of crash fixes. The list also covers weather that got stuck or changed too fast, a wrong frame rate on Xbox after resuming the game, players stuck in first-person after using the phone, black screens, audio problems and autosave warnings. Kotaku called it a huge set of vital fixes.</p>",
+    "es": "<p>GTA 6 recibió una nueva actualización el 30 de noviembre en PS5 y Xbox Series X|S. Push Square la identifica como la versión 1.003.000, mientras que las notas de soporte de Rockstar la llaman Title Update 930.087.001. Según Push Square, pesa unos 1,18 GB en PS5 y 2,34 GB en Xbox, y se distribuye por fases durante unas seis horas.</p><p>Esta vez Rockstar publicó notas detalladas. Lo principal son arreglos para muchos fallos que bloqueaban el avance de la historia en todos los capítulos, además de un gran paquete contra cierres inesperados. La lista también incluye el clima que se atascaba o cambiaba demasiado rápido, una tasa de fotogramas incorrecta en Xbox al reanudar el juego, jugadores atrapados en primera persona tras usar el teléfono, pantallas negras, problemas de audio y avisos de autoguardado. Kotaku lo describió como un enorme conjunto de arreglos vitales.</p>",
+    "pt": "<p>GTA 6 recebeu uma nova atualização em 30 de novembro no PS5 e no Xbox Series X|S. O Push Square a identifica como versão 1.003.000, enquanto as notas de suporte da Rockstar a chamam de Title Update 930.087.001. Segundo o Push Square, o download tem cerca de 1,18 GB no PS5 e 2,34 GB no Xbox, e está sendo liberado em etapas ao longo de umas seis horas.</p><p>Desta vez a Rockstar publicou notas detalhadas. O destaque são correções para vários problemas que travavam o avanço da história em todos os capítulos, além de um grande pacote contra travamentos. A lista também cobre o clima que ficava preso ou mudava rápido demais, taxa de quadros errada no Xbox ao retomar o jogo, jogadores presos em primeira pessoa depois de usar o celular, telas pretas, problemas de áudio e avisos de salvamento automático. O Kotaku chamou o pacote de uma enorme coleção de correções vitais.</p>"
+   }
+  },
+  {
+   "slug": "gta-vi-album-no-1-billboard-200-first-game-soundtrack",
+   "date": "2026-11-30T11:00:00Z",
+   "cat": "industry",
+   "src": [
+    "kt_billboard"
+   ],
+   "guide": "soundtrack",
+   "title": {
+    "en": "GTA VI: The Album hits No. 1 on the Billboard 200, a first for a game soundtrack",
+    "es": "GTA VI: The Album llega al n.º 1 del Billboard 200, algo inédito para una banda sonora de videojuego",
+    "pt": "GTA VI: The Album chega ao 1º lugar da Billboard 200, algo inédito para trilha de videogame"
+   },
+   "body": {
+    "en": "<p>The official GTA 6 soundtrack album has topped the Billboard 200 in the US. Kotaku, citing Billboard, reports that it is the first video game soundtrack ever to reach No. 1 on the chart. It debuted with 165,000 equivalent album units in its first week.</p><p>That total breaks down into roughly 85,000 album sales across digital and physical formats, about 78,000 units from 80.79 million on-demand streams, and around 2,000 from track downloads. Kotaku adds that it is the biggest sales week for a multi-artist album since the 2018 A Star Is Born soundtrack. The album, released alongside the game on November 19, also gave a lift to older songs featured in it, such as Carly Rae Jepsen's Run Away With Me.</p>",
+    "es": "<p>El álbum oficial de la banda sonora de GTA 6 ha llegado al primer puesto del Billboard 200 en Estados Unidos. Kotaku, citando a Billboard, informa que es la primera banda sonora de videojuego en alcanzar el n.º 1 de esa lista. Debutó con 165.000 unidades equivalentes en su primera semana.</p><p>Ese total se reparte en unas 85.000 ventas del álbum entre formatos digitales y físicos, unas 78.000 unidades procedentes de 80,79 millones de reproducciones bajo demanda y cerca de 2.000 de descargas de canciones. Kotaku añade que es la mejor semana de ventas para un álbum de varios artistas desde la banda sonora de A Star Is Born de 2018. El disco, lanzado junto al juego el 19 de noviembre, también impulsó canciones antiguas incluidas en él, como Run Away With Me de Carly Rae Jepsen.</p>",
+    "pt": "<p>O álbum oficial da trilha sonora de GTA 6 chegou ao topo da Billboard 200 nos Estados Unidos. O Kotaku, citando a Billboard, informa que é a primeira trilha de videogame a alcançar o 1º lugar da parada. A estreia foi com 165 mil unidades equivalentes na primeira semana.</p><p>Esse total se divide em cerca de 85 mil vendas do álbum entre formatos digitais e físicos, umas 78 mil unidades vindas de 80,79 milhões de streams sob demanda e perto de 2 mil de downloads de faixas. O Kotaku acrescenta que é a maior semana de vendas de um álbum com vários artistas desde a trilha de Nasce Uma Estrela (A Star Is Born), de 2018. O disco, lançado junto com o jogo em 19 de novembro, também impulsionou músicas antigas incluídas nele, como Run Away With Me, de Carly Rae Jepsen.</p>"
    }
   }
  ]
