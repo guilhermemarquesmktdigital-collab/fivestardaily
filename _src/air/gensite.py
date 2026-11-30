@@ -39,14 +39,15 @@ for k in ['about', 'contact', 'privacy', 'terms']:
 FAV = '<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27%3E%3Crect width=%2724%27 height=%2724%27 rx=%275%27 fill=%27%23140E2E%27/%3E%3Cpath d=%27M12 4l2.3 5 5.5.5-4.2 3.6 1.3 5.4L12 15.6l-4.9 2.9 1.3-5.4-4.2-3.6 5.5-.5z%27 fill=%27%23FFC94A%27/%3E%3C/svg%3E">'
 
 ARTS = {('guides/' + g['slug']): ('2026-11-13', g['title']['en'], g['lede']['en']) for g in C['GUIDES']}
+MOD = {('guides/' + x['slug']): (x.get('upd') or '2026-11-13') for x in C['GUIDES']}
 ARTS.update({('news/' + n['slug']): (n['date'][:10], n['title']['en'], re.sub('<[^>]+>', '', n['body']['en'])[:200]) for n in C['NEWS']})
 def jsonld(path, url, title, desc):
-    org = {'@type': 'Organization', 'name': 'Five Star Daily', 'url': origin + base, 'email': C['EMAIL']}
+    org = {'@type': 'Organization', 'name': 'Five Star Daily', 'url': origin + base, 'email': C['EMAIL'], 'sameAs': ['https://www.instagram.com/fivestardaily.news/']}
     if not path:
         d = [{'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'Five Star Daily', 'url': origin + base, 'description': desc, 'inLanguage': ['en', 'es', 'pt-BR'], 'publisher': org}, dict(org, **{'@context': 'https://schema.org'})]
     elif path in ARTS:
         date, h, ab = ARTS[path]
-        d = [{'@context': 'https://schema.org', '@type': 'NewsArticle' if path.startswith('news/') else 'Article', 'headline': h, 'description': ab, 'datePublished': date, 'dateModified': '2026-11-13', 'url': url, 'mainEntityOfPage': url, 'inLanguage': 'en', 'author': org, 'publisher': org, 'about': {'@type': 'VideoGame', 'name': 'Grand Theft Auto VI'}}]
+        d = [{'@context': 'https://schema.org', '@type': 'NewsArticle' if path.startswith('news/') else 'Article', 'headline': h, 'description': ab, 'datePublished': date, 'dateModified': MOD.get(path, date), 'image': origin + base + 'img/og/' + (path.replace('/', '-') if os.path.exists(f'{SC}/air/og/{path.replace(chr(47), chr(45))}.jpg') else 'default') + '.jpg', 'url': url, 'mainEntityOfPage': url, 'inLanguage': 'en', 'author': org, 'publisher': org, 'about': {'@type': 'VideoGame', 'name': 'Grand Theft Auto VI'}}]
     else:
         d = [{'@context': 'https://schema.org', '@type': 'WebPage', 'name': title, 'description': desc, 'url': url, 'isPartOf': {'@type': 'WebSite', 'name': 'Five Star Daily', 'url': origin + base}}]
     if path:
@@ -141,7 +142,7 @@ K = open(SC + '/air/indexnow.key').read().strip()
 open(f'{out}/{K}.txt', 'w').write(K)
 # indexnow
 if not noindex:
-    urls = ''.join(f'<url><loc>{origin}{base}{p + "/" if p else ""}</loc><lastmod>{TODAY}</lastmod></url>' for p, _, _ in pages) + ''.join(f'<url><loc>{origin}{base}{c}</loc><lastmod>{TODAY}</lastmod></url>' for c in ('chat/', 'chat/es/', 'chat/pt/', 'today/', 'today/es/', 'today/pt/'))
+    urls = ''.join(f'<url><loc>{origin}{base}{p + "/" if p else ""}</loc>' + (f'<lastmod>{MOD.get(p) or (ARTS[p][0] if p in ARTS else TODAY)}</lastmod>' if (p in ARTS or p in ('', 'live', 'videos', 'news', 'guides')) else '') + '</url>' for p, _, _ in pages) + ''.join(f'<url><loc>{origin}{base}{c}</loc><lastmod>{TODAY}</lastmod></url>' for c in ('chat/', 'chat/es/', 'chat/pt/', 'today/', 'today/es/', 'today/pt/'))
     open(out + '/sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + urls + '</urlset>\n')
     llms = ['# Five Star Daily', '', '> Unofficial fan site about Grand Theft Auto VI (GTA 6). Live streams, new videos, daily news with our own summaries, guides in English, Spanish and Portuguese. Not affiliated with Rockstar Games or Take-Two Interactive.', '', '## Guides']
     llms += [f'- [{g["title"]["en"]}]({origin}{base}guides/{g["slug"]}/): {g["lede"]["en"]}' for g in C['GUIDES']]

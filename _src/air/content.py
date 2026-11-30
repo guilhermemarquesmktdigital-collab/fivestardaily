@@ -59,7 +59,7 @@ GUIDES = [
 <h2>Espaço necessário</h2><p>A Rockstar informa que o pre-load precisa de <strong>até 212 GB</strong> livres, dependendo do console. Deixe um pouco mais de espaço, porque a instalação precisa de folga para descompactar.</p>
 <h2>Passo a passo</h2><ol><li>Faça a pré-venda da edição digital na PlayStation Store ou na Microsoft Store, se ainda não fez.</li><li>Abra a página do jogo na sua biblioteca e inicie o download.</li><li>Deixe o console em modo de repouso com os downloads ligados, para terminar durante a noite.</li><li>No dia do lançamento, conecte-se uma vez para o jogo liberar.</li></ol>
 <h2>Comprou a edição física?</h2><p>A edição em caixa vem com um código de download em vez de disco. Resgate o código na loja do console e o pre-load começa do mesmo jeito.</p>"""}},
- {'slug': 'trailers', 'cat': 'start', 'mins': 2, 'src': ['wikily', 'gtaintel_t'], 'videos': ['QdBZY2fkU-0', 'VQRLujxTm3c', 'tJbzMqJGH4k', 'rz1B4B2yBZY'],
+ {'slug': 'trailers', 'cat': 'start', 'mins': 2, 'upd': '2026-11-30', 'src': ['wikily', 'gtaintel_t'], 'videos': ['QdBZY2fkU-0', 'VQRLujxTm3c', 'tJbzMqJGH4k', 'rz1B4B2yBZY'],
   'title': {'en': 'Every official GTA 6 trailer, in order', 'es': 'Todos los tráilers oficiales de GTA 6, en orden', 'pt': 'Todos os trailers oficiais de GTA 6, em ordem'},
   'lede': {'en': 'Four official videos from Rockstar, from the first reveal to the launch trailer. Watch them all right here.',
            'es': 'Cuatro videos oficiales de Rockstar, del primer anuncio al tráiler de lanzamiento. Míralos todos aquí.',
@@ -79,7 +79,7 @@ GUIDES = [
 <p>Rockstar no ha publicado un Tráiler 3; en su lugar llegaron el vistazo extendido y el tráiler de lanzamiento.</p>""",
    'pt': """<ol class="tl"><li><strong>Trailer 1</strong> &middot; 4 de dezembro de 2023. O primeiro olhar sobre Lucia, Jason e Vice City.</li><li><strong>Trailer 2</strong> &middot; 6 de maio de 2025. Mais da história de Jason e Lucia e uma visão maior de Leonida.</li><li><strong>An Extended Look</strong> &middot; 27 de agosto de 2026. Cerca de 26 minutos de imagens do jogo, a maior amostra antes do lançamento.</li><li><strong>Trailer de lançamento</strong> &middot; outubro de 2026. O último trailer antes da estreia em 19 de novembro.</li></ol>
 <p>A Rockstar não lançou um Trailer 3; no lugar dele vieram o vídeo estendido e o trailer de lançamento.</p>"""}},
- {'slug': 'leonida-regions', 'cat': 'start', 'mins': 3, 'src': ['gfinity'],
+ {'slug': 'leonida-regions', 'cat': 'start', 'mins': 3, 'upd': '2026-11-30', 'src': ['gfinity'],
   'title': {'en': "Leonida's six confirmed regions, explained", 'es': 'Las seis regiones confirmadas de Leonida, explicadas', 'pt': 'As seis regiões confirmadas de Leonida, explicadas'},
   'lede': {'en': 'Rockstar has named six places in its Florida-inspired state. Here is what each one is like.',
            'es': 'Rockstar ha nombrado seis lugares de su estado inspirado en Florida. Así es cada uno.',
