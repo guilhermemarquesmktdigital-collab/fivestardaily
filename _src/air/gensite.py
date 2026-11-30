@@ -67,6 +67,31 @@ def ogimg(path, title):
     return (f'<meta property="og:image" content="{u}">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
             f'<meta property="og:image:alt" content="{html.escape(title)}">\n<meta name="twitter:card" content="summary_large_image">\n<meta name="twitter:image" content="{u}">\n')
 
+
+def _esc(t): return html.escape(t, quote=True)
+def _srcs(keys):
+    return '<aside class="srcs"><h3>Sources</h3><ul>' + ''.join('<li><a href="%s" target="_blank" rel="noopener">%s &#8599;</a></li>' % (C['S'][k][1], _esc(C['S'][k][0])) for k in keys) + '</ul></aside>'
+def _shell(back, backlabel, kicker, title, lede, meta, body):
+    return ('<div class="pg-head"><a class="back" href="%s">&larr; %s</a></div><article class="panel art"><p class="kick">%s</p><h1>%s</h1>%s<p class="meta">%s</p><div class="prose">%s</div></article>'
+            % (back, _esc(backlabel), _esc(kicker), _esc(title), ('<p class="lede">%s</p>' % _esc(lede)) if lede else '', meta, body))
+def prerender(path):
+    """Static English copy of guide/news/site pages so crawlers see the text without running JS. The app replaces it on load."""
+    parts = path.split('/')
+    if parts[0] == 'guides' and len(parts) == 2:
+        g = next((x for x in C['GUIDES'] if x['slug'] == parts[1]), None)
+        if not g: return ''
+        rel = ''.join('<li><a href="%sguides/%s/">%s</a></li>' % (base, x['slug'], _esc(x['title']['en'])) for x in C['GUIDES'] if x['slug'] != g['slug'] and x.get('cat') == g.get('cat'))[:2400]
+        more = ('<h2 class="sub2">More guides</h2><ul>' + rel + '</ul>') if rel else ''
+        return _shell(base + 'guides/', 'Guides', 'Written by Five Star Daily', g['title']['en'], g['lede']['en'], 'Updated %s &middot; %s min read' % (g.get('upd') or '2026-11-13', g['mins']), g['body']['en'] + _srcs(g['src']) + more)
+    if parts[0] == 'news' and len(parts) == 2:
+        n = next((x for x in C['NEWS'] if x['slug'] == parts[1]), None)
+        if not n: return ''
+        first = C['S'][n['src'][0]]
+        return _shell(base + 'news/', 'Today\u2019s news', 'Our summary', n['title']['en'], '', n['date'][:10], n['body']['en'] + '<p><a class="btn" href="%s" target="_blank" rel="noopener">Read the full story at %s &#8599;</a></p>' % (first[1], _esc(first[0].split(':')[0])) + _srcs(n['src']))
+    if path in C['PAGES']:
+        x = C['PAGES'][path]
+        return _shell(base, 'Menu', 'Five Star Daily', x['title']['en'], '', '', x['body']['en'])
+    return ''
 def page_html(path, title, desc, robots_noindex=False):
     url = origin + base + (path + '/' if path else '')
     head = (f'<meta name="fsd-base" content="{base}">\n'
@@ -85,7 +110,12 @@ def page_html(path, title, desc, robots_noindex=False):
         s = s.replace('__LATEST__', _lat)
     else:
         s = s.replace('__LATEST__', '')
-    s = s.replace('<span class="logo">Five Star Daily</span>', '<h1 class="logo" style="margin:0 0 -.16em">Five Star Daily<span style="position:absolute;left:-9999px">: GTA 6 news, videos, live streams and guides</span></h1>', 1)
+    if path == '':
+      s = s.replace('<span class="logo">Five Star Daily</span>', '<h1 class="logo" style="margin:0 0 -.16em">Five Star Daily<span style="position:absolute;left:-9999px">: GTA 6 news, videos, live streams and guides</span></h1>', 1)
+    _pre = prerender(path)
+    if _pre:
+        s = s.replace('<main class="page" data-page aria-live="polite">', '<main class="page" data-page aria-live="polite">' + _pre, 1)
+        s = s.replace('<body class="', '<body class="inner ', 1)
     return s.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n' + head, 1)
 
 if os.path.exists(out):
