@@ -9,6 +9,7 @@ S = {
  'wc_cloud': ['Windows Central: GTA 6 will be playable on Xbox Cloud Gaming, with a few catches', 'https://www.windowscentral.com/gaming/xbox/grand-theft-auto-6-will-be-playable-on-xbox-cloud-gaming-but-there-are-a-few-catches'],
  'push_code': ['Push Square: GTA 6 physical edition is a code in the box', 'https://www.pushsquare.com/news/2026/06/gta-6-physical-edition-doesnt-come-with-discs-its-a-code-in-the-box'],
  'wikily': ['Wikily: GTA 6 trailers', 'https://wikily.gg/gta-6/trailers'],
+ 'gtaintel_t': ['GTAintel: GTA 6 Trailer 1 vs Trailer 2', 'https://gtaintel.com/news/gta-6-trailer-1-vs-trailer-2-differences'],
  'gfinity': ['Gfinity: Every confirmed location in Leonida', 'https://www.gfinityesports.com/article/gta-6-map-guide-every-confirmed-location-in-leonida'],
 }
 
@@ -58,14 +59,22 @@ GUIDES = [
 <h2>Espaço necessário</h2><p>A Rockstar informa que o pre-load precisa de <strong>até 212 GB</strong> livres, dependendo do console. Deixe um pouco mais de espaço, porque a instalação precisa de folga para descompactar.</p>
 <h2>Passo a passo</h2><ol><li>Faça a pré-venda da edição digital na PlayStation Store ou na Microsoft Store, se ainda não fez.</li><li>Abra a página do jogo na sua biblioteca e inicie o download.</li><li>Deixe o console em modo de repouso com os downloads ligados, para terminar durante a noite.</li><li>No dia do lançamento, conecte-se uma vez para o jogo liberar.</li></ol>
 <h2>Comprou a edição física?</h2><p>A edição em caixa vem com um código de download em vez de disco. Resgate o código na loja do console e o pre-load começa do mesmo jeito.</p>"""}},
- {'slug': 'trailers', 'cat': 'start', 'mins': 2, 'src': ['wikily'], 'videos': ['QdBZY2fkU-0', 'VQRLujxTm3c', 'tJbzMqJGH4k', 'rz1B4B2yBZY'],
+ {'slug': 'trailers', 'cat': 'start', 'mins': 2, 'src': ['wikily', 'gtaintel_t'], 'videos': ['QdBZY2fkU-0', 'VQRLujxTm3c', 'tJbzMqJGH4k', 'rz1B4B2yBZY'],
   'title': {'en': 'Every official GTA 6 trailer, in order', 'es': 'Todos los tráilers oficiales de GTA 6, en orden', 'pt': 'Todos os trailers oficiais de GTA 6, em ordem'},
   'lede': {'en': 'Four official videos from Rockstar, from the first reveal to the launch trailer. Watch them all right here.',
            'es': 'Cuatro videos oficiales de Rockstar, del primer anuncio al tráiler de lanzamiento. Míralos todos aquí.',
            'pt': 'Quatro vídeos oficiais da Rockstar, do primeiro anúncio ao trailer de lançamento. Assista a todos aqui mesmo.'},
   'body': {
    'en': """<ol class="tl"><li><strong>Trailer 1</strong> &middot; December 4, 2023. The first look at Lucia, Jason and Vice City.</li><li><strong>Trailer 2</strong> &middot; May 6, 2025. More of Jason and Lucia's story and a wider look at Leonida.</li><li><strong>An Extended Look</strong> &middot; August 27, 2026. About 26 minutes of in-game footage, the longest look at the game before launch.</li><li><strong>Launch Trailer</strong> &middot; October 2026. The final trailer before release on November 19.</li></ol>
-<p>Rockstar has released no Trailer 3; the extended look and the launch trailer came instead.</p>""",
+<p>Rockstar has released no Trailer 3; the extended look and the launch trailer came instead.</p>
+<h2>Trailer 1 vs Trailer 2: what changed</h2>
+<ul><li><strong>Where it ran.</strong> Trailer 1 was a YouTube exclusive. Trailer 2 went out on all the major platforms at once.</li>
+<li><strong>Reach.</strong> GTAintel reports about 93 million views in the first 24 hours for Trailer 1 and about 475 million for Trailer 2.</li>
+<li><strong>Music.</strong> Trailer 1 was set to Tom Petty's &ldquo;Love Is a Long Road.&rdquo;</li>
+<li><strong>Characters.</strong> Trailer 1 introduced Lucia. Trailer 2 brought in Jason as her partner and put a wider supporting cast in view.</li>
+<li><strong>Places.</strong> Trailer 1 stayed mostly in Vice City. Trailer 2 showed much more of Leonida: wetlands, the keys and rural backcountry.</li>
+<li><strong>What stayed the same.</strong> The setting, Lucia at the center, and a tone of crime, satire and sun-soaked excess.</li></ul>
+<h2>How to watch them</h2><p>Watch in release order: Trailer 1 for the tone, Trailer 2 for the story and the map, then the extended look for how the game actually plays. Then read our guides on <a href="#g-jason-and-lucia">Jason and Lucia</a> and <a href="#g-leonida-regions">Leonida's regions</a> to put names to what you saw.</p>""",
    'es': """<ol class="tl"><li><strong>Tráiler 1</strong> &middot; 4 de diciembre de 2023. El primer vistazo a Lucia, Jason y Vice City.</li><li><strong>Tráiler 2</strong> &middot; 6 de mayo de 2025. Más de la historia de Jason y Lucia y una mirada más amplia a Leonida.</li><li><strong>An Extended Look</strong> &middot; 27 de agosto de 2026. Unos 26 minutos de imágenes del juego, la mirada más larga antes del lanzamiento.</li><li><strong>Tráiler de lanzamiento</strong> &middot; octubre de 2026. El último tráiler antes del estreno el 19 de noviembre.</li></ol>
 <p>Rockstar no ha publicado un Tráiler 3; en su lugar llegaron el vistazo extendido y el tráiler de lanzamiento.</p>""",
    'pt': """<ol class="tl"><li><strong>Trailer 1</strong> &middot; 4 de dezembro de 2023. O primeiro olhar sobre Lucia, Jason e Vice City.</li><li><strong>Trailer 2</strong> &middot; 6 de maio de 2025. Mais da história de Jason e Lucia e uma visão maior de Leonida.</li><li><strong>An Extended Look</strong> &middot; 27 de agosto de 2026. Cerca de 26 minutos de imagens do jogo, a maior amostra antes do lançamento.</li><li><strong>Trailer de lançamento</strong> &middot; outubro de 2026. O último trailer antes da estreia em 19 de novembro.</li></ol>
@@ -76,12 +85,12 @@ GUIDES = [
            'es': 'Rockstar ha nombrado seis lugares de su estado inspirado en Florida. Así es cada uno.',
            'pt': 'A Rockstar já nomeou seis lugares do seu estado inspirado na Flórida. Veja como é cada um.'},
   'body': {
-   'en': """<h2>Vice City</h2><p>The state's sun and fun capital: white-sand beaches, pastel art deco, busy neighborhoods and street markets.</p>
-<h2>Leonida Keys</h2><p>A chain of tropical islands with a laid-back mood and lively bars. The water is beautiful, and not always safe.</p>
-<h2>Grassrivers</h2><p>Wetlands that recall the Everglades, with alligators and flamingos, and stranger things deeper in the mangroves.</p>
-<h2>Port Gellhorn</h2><p>Leonida's forgotten coast: cheap motels, closed attractions and empty strip malls in a town that has seen better days.</p>
-<h2>Ambrosia</h2><p>An industrial area built around a big sugar refinery, the town's main employer, with a local biker gang close by.</p>
-<h2>Mount Kalaga</h2><p>A national park on the northern border, known for hunting, fishing and off-road trails, and for the loners who live in its backwoods.</p>
+   'en': """<h2>Vice City</h2><p>The state's sun and fun capital: white-sand beaches, pastel art deco, busy neighborhoods and street markets. Named spots include Ocean Beach (white sand and pastel art deco), Little Cube (busy bakeries) and the Tisha-Wocka flea market, known for bootleg luxury goods. The mood is glamour, hustle and greed.</p>
+<h2>Leonida Keys</h2><p>A chain of tropical islands with a laid-back mood and lively bars. The water is beautiful, and not always safe. Expect bars and yachts at the port, and a region Rockstar describes as having the most beautiful and dangerous waters in America.</p>
+<h2>Grassrivers</h2><p>Wetlands that recall the Everglades, with alligators and pink flamingos at the surface, and deadlier predators and stranger creatures deeper in the mangroves. Rockstar's own line is that the surface hides dangers.</p>
+<h2>Port Gellhorn</h2><p>Leonida's forgotten coast: cheap motels, closed attractions and empty strip malls in a town that has seen better days. The Starlet Motel appears in Rockstar's imagery, dirt biking is part of the local scene, and the advice is to keep your wallet close.</p>
+<h2>Ambrosia</h2><p>An industrial area built around the Allied Crystal sugar refinery, the town's main employer, with a local biker gang close by supplying much of what the community needs. It leans on old-school American industry and values.</p>
+<h2>Mount Kalaga</h2><p>A national park on the northern border, known for hunting, fishing and off-road trails, with winding roads through rocky hills. Its backwoods are home to loners, from hillbilly mystics to paranoid radicals living off the government's radar.</p>
 <p>See where they sit on <a href="#map">our map of Leonida</a>.</p>""",
    'es': """<h2>Vice City</h2><p>La capital del sol y la diversión: playas de arena blanca, art déco en tonos pastel, barrios llenos de vida y mercados callejeros.</p>
 <h2>Leonida Keys</h2><p>Una cadena de islas tropicales con ambiente relajado y bares animados. El agua es preciosa, y no siempre segura.</p>
