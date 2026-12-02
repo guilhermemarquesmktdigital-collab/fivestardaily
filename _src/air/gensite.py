@@ -126,8 +126,14 @@ def page_html(path, title, desc, robots_noindex=False, lang='en'):
         _news = sorted(C['NEWS'], key=lambda n: n['date'], reverse=True)[:3]
         _lat = '<ul class="qn" aria-label="Latest news">' + ''.join(f'<li><small>{n["date"][5:10]}</small><a href="{base}news/{n["slug"]}/">{html.escape(n["title"]["en"])}</a></li>' for n in _news) + '</ul>'
         s = s.replace('__LATEST__', _lat)
+        _intro = '<section class="sp" aria-label="About Five Star Daily"><h2>GTA 6 news, guides and tools, updated daily</h2><p>Five Star Daily is an independent fan site for Grand Theft Auto VI, written for players in English, Spanish and Portuguese. We follow what Rockstar and the press publish, explain it in our own words, and link every original source. Alongside the news you will find long-form <a href="%sguides/">guides</a> on the story, the map and the systems, an interactive <a href="%smap/">map of Leonida</a>, a 100%% <a href="%schecklist/">checklist</a>, and a hand-picked <a href="%svideos/">video</a> and <a href="%slive/">live stream</a> hub. Read <a href="%sabout/">how we work</a> or <a href="%scontact/">get in touch</a>.</p><h2>Latest news</h2>' % ((base,)*7)
+        for n in _news:
+            _fp = re.search(r'<p>(.*?)</p>', n['body']['en'], re.S)
+            _intro += '<p><a href="%snews/%s/"><b>%s</b></a> - %s</p>' % (base, n['slug'], html.escape(n['title']['en']), _fp.group(1) if _fp else '')
+        _intro += '</section>'
+        s = s.replace('__INTRO__', _intro)
     else:
-        s = s.replace('__LATEST__', '')
+        s = s.replace('__LATEST__', '').replace('__INTRO__', '')
     if path == '':
       s = s.replace('<span class="logo">Five Star Daily</span>', '<h1 class="logo" style="margin:0 0 -.16em">Five Star Daily<span style="position:absolute;left:-9999px">: GTA 6 news, videos, live streams and guides</span></h1>', 1)
     _pre = prerender(path, lang)
