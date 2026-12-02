@@ -187,6 +187,30 @@
   "gr_union_vote": [
    "GamesRadar+: Rockstar workers vote against union recognition deal, but those in favor vow to keep fighting",
    "https://www.gamesradar.com/games/grand-theft-auto/following-gta-6-release-rockstar-workers-vote-against-union-recognition-deal-but-those-in-favor-vow-to-keep-fighting/"
+  ],
+  "df_downgrade": [
+   "Push Square: GTA 6 Graphics 'Downgrade' Put to the Test After Patch",
+   "https://www.pushsquare.com/news/2026/12/gta-6-graphics-downgrade-put-to-the-test-after-patch"
+  ],
+  "kt_downgrade": [
+   "Kotaku: GTA 6 Downgrade Conspirators Were Talking Complete Bollocks",
+   "https://kotaku.com/gta-6-downgrade-conspirators-digital-foundry-patch-notes-rockstar-2001002593"
+  ],
+  "ign_cloudy": [
+   "IGN: There Is No GTA 6 Graphics Downgrade, Tech Experts Say, It's Just Cloudy",
+   "https://www.ign.com/articles/there-is-no-gta-6-graphics-downgrade-tech-experts-say-its-just-cloudy"
+  ],
+  "ind_refunds": [
+   "The Independent (via Yahoo): Sony is handing out refunds on GTA 6",
+   "https://uk.style.yahoo.com/sony-handing-refunds-gta-6-125410550.html"
+  ],
+  "nbc_refunds": [
+   "Notebookcheck: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update",
+   "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html"
+  ],
+  "tt_refunds": [
+   "TweakTown: Sony confirms GTA 6 PS5 error is under investigation along with a refund offer",
+   "https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html"
   ]
  },
  "NEWS": [
@@ -806,6 +830,48 @@
     "en": "<p>Employees at Rockstar's UK studios have voted against formally recognizing the IWGB union, which backs the Rockstar Game Workers Union. The ballot ran over two weeks, overlapping with GTA 6's launch, across offices in Edinburgh, Leeds, Lincoln, Dundee and London. According to Game Developer and GamesRadar+, turnout was 93.2%: 1,163 staff voted against (75.3%) and 381 in favor (24.7%).</p><p>Recognition would have set up a formal collective bargaining framework with management. The IWGB says the result does not stop workers organizing with it, and it plans to keep pushing on pay transparency, overtime pay and protections around AI and layoffs. Rockstar's head of publishing, Jennifer Kolbe, said the company is \"extraordinarily proud of our team\". Game Developer also notes that a separate employment tribunal over dismissed staff is ongoing; Rockstar denies their claims.</p>",
     "es": "<p>Los empleados de los estudios británicos de Rockstar han votado en contra de reconocer formalmente al sindicato IWGB, que respalda al Rockstar Game Workers Union. La votación duró dos semanas, coincidiendo con el lanzamiento de GTA 6, en las oficinas de Edimburgo, Leeds, Lincoln, Dundee y Londres. Según Game Developer y GamesRadar+, la participación fue del 93,2%: 1.163 personas votaron en contra (75,3%) y 381 a favor (24,7%).</p><p>El reconocimiento habría creado un marco formal de negociación colectiva con la dirección. El IWGB afirma que el resultado no impide que los trabajadores se organicen con el sindicato y que seguirá reclamando transparencia salarial, pago de horas extra y protecciones frente a la IA y los despidos. Jennifer Kolbe, responsable de publicación de Rockstar, dijo que la empresa está \"extraordinarily proud of our team\". Game Developer recuerda además que sigue en curso un tribunal laboral por empleados despedidos; Rockstar niega sus acusaciones.</p>",
     "pt": "<p>Os funcionários dos estúdios da Rockstar no Reino Unido votaram contra o reconhecimento formal do sindicato IWGB, que apoia o Rockstar Game Workers Union. A votação durou duas semanas, coincidindo com o lançamento de GTA 6, nos escritórios de Edimburgo, Leeds, Lincoln, Dundee e Londres. Segundo o Game Developer e a GamesRadar+, a participação foi de 93,2%: 1.163 pessoas votaram contra (75,3%) e 381 a favor (24,7%).</p><p>O reconhecimento criaria uma estrutura formal de negociação coletiva com a direção. O IWGB diz que o resultado não impede os trabalhadores de se organizarem com o sindicato e que vai continuar lutando por transparência salarial, pagamento de horas extras e proteções contra IA e demissões. Jennifer Kolbe, chefe de publicação da Rockstar, disse que a empresa está \"extraordinarily proud of our team\". O Game Developer lembra ainda que segue em andamento um tribunal trabalhista sobre funcionários demitidos; a Rockstar nega as acusações.</p>"
+   }
+  },
+  {
+   "slug": "digital-foundry-gta-6-no-graphics-downgrade-weather",
+   "date": "2026-12-01T14:54:00Z",
+   "cat": "gameplay",
+   "src": [
+    "df_downgrade",
+    "kt_downgrade",
+    "ign_cloudy"
+   ],
+   "guide": "gta-6-patch-notes",
+   "title": {
+    "en": "Digital Foundry finds no GTA 6 graphics downgrade: it was the weather",
+    "es": "Digital Foundry no encuentra ningún recorte gráfico en GTA 6: era el clima",
+    "pt": "Digital Foundry não encontra downgrade gráfico em GTA 6: era o clima"
+   },
+   "body": {
+    "en": "<p>After the first post-launch patches, some players shared side-by-side screenshots claiming GTA 6 looked worse than at launch. Digital Foundry put that theory to the test, comparing launch footage with patched versions on PS5 Pro, PS5 and Xbox Series X. Shadows, ray-traced global illumination, image quality, textures, crowd density and performance all matched.</p><p>The one real difference was the sky. Rockstar's November 23 notes fixed weather that stayed unchanged for long periods, so patched games now show more varied, often cloudier conditions, which mute colors and soften shadows. In missions with fixed weather and time of day, Kotaku reports DF found the versions identical. DF also notes that reloading a save can change the weather, so fair comparisons need matching conditions.</p>",
+    "es": "<p>Tras los primeros parches posteriores al lanzamiento, algunos jugadores compartieron capturas comparativas asegurando que GTA 6 se veía peor que en su estreno. Digital Foundry puso a prueba esa teoría comparando material del lanzamiento con versiones actualizadas en PS5 Pro, PS5 y Xbox Series X. Sombras, iluminación global con trazado de rayos, calidad de imagen, texturas, densidad de multitudes y rendimiento coincidían.</p><p>La única diferencia real estaba en el cielo. Las notas de Rockstar del 23 de noviembre corrigieron un clima que no cambiaba durante largos periodos, así que ahora las partidas muestran condiciones más variadas y a menudo más nubladas, que apagan los colores y suavizan las sombras. Según Kotaku, en misiones con clima y hora fijos DF encontró las versiones idénticas. DF también señala que recargar una partida puede cambiar el clima, así que una comparación justa exige las mismas condiciones.</p>",
+    "pt": "<p>Depois dos primeiros patches pós-lançamento, alguns jogadores compartilharam comparações de capturas dizendo que GTA 6 estava pior do que na estreia. A Digital Foundry testou essa teoria comparando imagens do lançamento com versões atualizadas no PS5 Pro, PS5 e Xbox Series X. Sombras, iluminação global com ray tracing, qualidade de imagem, texturas, densidade de multidões e desempenho eram iguais.</p><p>A única diferença real estava no céu. As notas da Rockstar de 23 de novembro corrigiram um clima que ficava sem mudar por longos períodos, então as partidas agora mostram condições mais variadas e muitas vezes mais nubladas, que deixam as cores mais apagadas e as sombras mais suaves. Segundo o Kotaku, em missões com clima e horário fixos a DF achou as versões idênticas. A DF também lembra que recarregar um save pode mudar o clima, então uma comparação justa exige as mesmas condições.</p>"
+   }
+  },
+  {
+   "slug": "gta-6-ps5-ce-108255-1-crashes-playstation-refunds",
+   "date": "2026-12-01T12:54:00Z",
+   "cat": "industry",
+   "src": [
+    "ind_refunds",
+    "nbc_refunds",
+    "tt_refunds"
+   ],
+   "guide": "gta-6-patch-notes",
+   "title": {
+    "en": "Some GTA 6 PS5 players with CE-108255-1 crashes are getting PlayStation Store refunds",
+    "es": "Algunos jugadores de GTA 6 en PS5 con cierres CE-108255-1 están recibiendo reembolsos de PlayStation Store",
+    "pt": "Alguns jogadores de GTA 6 no PS5 com travamentos CE-108255-1 estão recebendo reembolso da PlayStation Store"
+   },
+   "body": {
+    "en": "<p>A share of PS5 players keep reporting the error CE-108255-1 in GTA 6, which can throw them back to the console dashboard or freeze the game during missions and cutscenes; some say it stops their story progress. Notebookcheck and TweakTown point to a Reddit post where a player shared Sony support's reply: the error had been reported by multiple users, was under investigation, and a refund was offered under the faulty digital content policy.</p><p>The Independent reports that Sony is making an exception for players with genuine technical problems, not for those who simply changed their minds. Neither Sony nor Rockstar has made a public statement or given a fix date. The Independent adds that the issues continued after the November 30 update, whose notes do not name this error.</p>",
+    "es": "<p>Parte de los jugadores de PS5 sigue reportando el error CE-108255-1 en GTA 6, que puede devolverlos al menú de la consola o congelar el juego durante misiones y cinemáticas; algunos dicen que les impide avanzar en la historia. Notebookcheck y TweakTown citan una publicación de Reddit en la que un jugador compartió la respuesta del soporte de Sony: varios usuarios habían reportado el error, estaba en investigación y se le ofreció un reembolso bajo la política de contenido digital defectuoso.</p><p>The Independent informa que Sony está haciendo una excepción para quienes tienen problemas técnicos reales, no para quienes simplemente cambiaron de opinión. Ni Sony ni Rockstar han hecho una declaración pública ni dado fecha para una solución. The Independent añade que los problemas siguieron tras la actualización del 30 de noviembre, cuyas notas no mencionan este error.</p>",
+    "pt": "<p>Parte dos jogadores de PS5 continua relatando o erro CE-108255-1 em GTA 6, que pode jogá-los de volta para a tela inicial do console ou congelar o jogo durante missões e cenas; alguns dizem que isso impede o avanço na história. Notebookcheck e TweakTown citam um post no Reddit em que um jogador compartilhou a resposta do suporte da Sony: vários usuários tinham relatado o erro, ele estava em investigação e foi oferecido reembolso pela política de conteúdo digital com defeito.</p><p>O The Independent informa que a Sony está abrindo exceção para quem tem problemas técnicos reais, não para quem só mudou de ideia. Nem a Sony nem a Rockstar fizeram declaração pública ou deram prazo para uma correção. O jornal acrescenta que os problemas continuaram depois da atualização de 30 de novembro, cujas notas não citam esse erro.</p>"
    }
   }
  ]
