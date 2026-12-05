@@ -6,6 +6,7 @@ S4 = {
  'ps_patch1003': ['Push Square: GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here', 'https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here'],
  'rs_tu930': ['Rockstar Support: GTAVI Title Update 930.087.001 Notes (PS5 / Xbox Series X|S)', 'https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s'],
  'tr_80h': ['TechRadar: GTA 6 can take up to 80 hours to beat, Rockstar confirms', 'https://techradar.com/gaming/gta-6-will-be-a-massive-game-and-rockstars-longest-yet-as-the-studio-confirms-it-can-take-up-to-80-hours-to-beat'],
+ 'gwr_acclaim': ['Guinness World Records: GTA VI beats Ocarina of Time to become the most critically acclaimed game ever', 'https://www.guinnessworldrecords.com/news/2026/12/gta-vi-beats-ocarina-of-time-to-become-the-most-critically-acclaimed-game-ever'],
  'tpu_rev': ['TechPowerUp: GTA 6 review roundup, 99 on Metacritic and 118 perfect scores', 'https://www.techpowerup.com/354998/gta-6-review-roundup-99-on-metacritic-and-118-perfect-scores'],
  'jj_size': ['Just Jared: GTA 6 download size and storage on PS5 and Xbox', 'https://www.justjared.com/2026/11/17/gta-6-download-size-storage-ps5-xbox-preload/'],
  'out_online': ['Outlook Respawn: GTA 6 online plans remain under wraps ahead of November release', 'https://respawn.outlookindia.com/gaming/gaming-news/gta-6-online-plans-remain-under-wraps-ahead-of-november-release'],
@@ -85,7 +86,7 @@ g('how-long-to-beat-gta-6', 3, ['tr_80h'],
 <h2>O que é estimativa</h2><p>A TechRadar diz que, com exploração do mundo aberto e missões secundárias, o total pode passar de 100 horas. É palpite do veículo, não da Rockstar. Seu tempo vai depender de quanto você explora, então trate as 80 horas como o ritmo de um desenvolvedor, não como regra.</p>"""},
  upd='2026-11-25')
 
-g('gta-6-review-scores', 3, ['tpu_rev'],
+g('gta-6-review-scores', 3, ['tpu_rev', 'gwr_acclaim'],
  {'en': 'GTA 6 review scores: 99 on Metacritic, and the lowest score',
   'es': 'Notas de GTA 6: 99 en Metacritic y la nota más baja',
   'pt': 'Notas de GTA 6: 99 no Metacritic e a nota mais baixa'},
@@ -93,15 +94,18 @@ g('gta-6-review-scores', 3, ['tpu_rev'],
   'es': 'GTA 6 igualó la mejor nota de la historia en Metacritic. Aquí están los números, los 10 perfectos y la reseña más baja.',
   'pt': 'GTA 6 igualou a melhor nota da história no Metacritic. Veja os números, as notas máximas e a análise mais baixa.'},
  {'en': """<h2>The numbers</h2><ul><li><strong>PS5: 99 on Metacritic</strong>, from 147 critic reviews, with 118 perfect scores. At the time of the roundup there were no mixed or negative reviews.</li><li><strong>Xbox Series X|S: 99</strong>, but from only 14 reviews.</li></ul><p>That ties <em>Ocarina of Time</em> and sits above GTA 4, which scored 98. Full marks came from outlets including IGN, GameSpot and Eurogamer.</p>
+<h2>A Guinness World Record</h2><p>On December 1, Guinness World Records named GTA VI the <strong>most critically acclaimed videogame ever</strong>, taking the title from <em>Ocarina of Time</em>. Guinness cites its 99 on Metacritic, now from <strong>163 PS5 reviews</strong> and 14 on Xbox Series X.</p>
 <h2>The lower scores</h2><p>The lowest was <strong>80 from ScreenHub</strong>, whose reviewer said the game drags on for quite a bit before it finally lets loose. Other scores below perfect included GameStar (97), Wccftech (96), and the New York Times and IGN Japan (90).</p>
 <h2>Platforms</h2><p>The scores are for PS5 and Xbox Series X|S. There is no PC version yet, see our PC release date guide.</p>""",
   'es': """<h2>Los números</h2><ul><li><strong>PS5: 99 en Metacritic</strong>, con 147 reseñas de la crítica y 118 notas perfectas. Cuando se hizo el resumen no había reseñas mixtas ni negativas.</li><li><strong>Xbox Series X|S: 99</strong>, pero con solo 14 reseñas.</li></ul><p>Eso iguala a <em>Ocarina of Time</em> y supera a GTA 4, que tuvo 98. Medios como IGN, GameSpot y Eurogamer dieron la nota máxima.</p>
+<h2>Un récord Guinness</h2><p>El 1 de diciembre, Guinness World Records nombró a GTA VI el <strong>videojuego más aclamado por la crítica de la historia</strong>, quitándole el título a <em>Ocarina of Time</em>. Guinness cita su 99 en Metacritic, ahora con <strong>163 reseñas en PS5</strong> y 14 en Xbox Series X.</p>
 <h2>Las notas más bajas</h2><p>La más baja fue <strong>80 de ScreenHub</strong>, cuyo reseñista dijo que el juego se alarga bastante antes de soltarse por fin. Otras notas por debajo del máximo: GameStar (97), Wccftech (96), y el New York Times e IGN Japón (90).</p>
 <h2>Plataformas</h2><p>Las notas son de PS5 y Xbox Series X|S. Todavía no hay versión de PC; mira nuestra guía de la fecha en PC.</p>""",
   'pt': """<h2>Os números</h2><ul><li><strong>PS5: 99 no Metacritic</strong>, com 147 análises da crítica e 118 notas máximas. Na época do resumo não havia análises mistas nem negativas.</li><li><strong>Xbox Series X|S: 99</strong>, mas com apenas 14 análises.</li></ul><p>Isso empata com <em>Ocarina of Time</em> e fica acima de GTA 4, que teve 98. Veículos como IGN, GameSpot e Eurogamer deram nota máxima.</p>
+<h2>Um recorde no Guinness</h2><p>Em 1º de dezembro, o Guinness World Records apontou GTA VI como o <strong>videogame mais aclamado pela crítica de todos os tempos</strong>, tirando o título de <em>Ocarina of Time</em>. O Guinness cita a nota 99 no Metacritic, agora com <strong>163 análises no PS5</strong> e 14 no Xbox Series X.</p>
 <h2>As notas mais baixas</h2><p>A mais baixa foi <strong>80, do ScreenHub</strong>, cujo analista disse que o jogo demora bastante até finalmente se soltar. Outras notas abaixo do máximo: GameStar (97), Wccftech (96), e o New York Times e a IGN Japão (90).</p>
 <h2>Plataformas</h2><p>As notas são de PS5 e Xbox Series X|S. Ainda não há versão para PC; veja nosso guia da data no PC.</p>"""},
- upd='2026-11-25')
+ upd='2026-12-05')
 
 g('gta-6-file-size', 3, ['jj_size'],
  {'en': 'GTA 6 file size: how much space you need on PS5 and Xbox',
