@@ -335,9 +335,55 @@
   "gr_root_lines": [
    "GamesRadar+: Emmy-winning GTA 6 actor Stephen Root says he recorded 15,000 voice lines for Brian",
    "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/"
+  ],
+  "tr_tennant_bodies": [
+   "TechRadar: GTA 6 vice president of animation says Rockstar decided early on to push the variation in character sizes and body types",
+   "https://www.techradar.com/gaming/gta-6-vice-president-of-animation-says-rockstar-decided-early-on-to-push-the-variation-in-character-sizes-and-body-types-which-meant-animators-had-to-adopt-new-techniques-compared-to-a-traditional-approach"
+  ],
+  "fb_chapter4": [
+   "Forbes: GTA 6 has been out for 2 weeks, and almost 90 percent of tracked players still haven't made it past the same point",
+   "https://www.forbes.com/sites/brianmazique/2026/12/05/gta-6-has-been-out-for-2-weeks-and-almost-90-percent-of-tracked-players-still-havent-made-it-past-the-same-point/"
   ]
  },
  "NEWS": [
+  {
+   "slug": "rockstar-mark-tennant-gta-6-body-types-animation",
+   "date": "2026-12-06T12:00:00Z",
+   "cat": "gameplay",
+   "src": [
+    "tr_tennant_bodies"
+   ],
+   "guide": "characters",
+   "title": {
+    "en": "Rockstar's animation chief explains why GTA 6's people come in so many shapes and sizes",
+    "es": "El jefe de animación de Rockstar explica por qué la gente de GTA 6 tiene tantas formas y tamaños",
+    "pt": "Chefe de animação da Rockstar explica por que as pessoas de GTA 6 têm tantos formatos e tamanhos"
+   },
+   "body": {
+    "en": "<p>Mark Tennant, Rockstar's Vice President of Animation, told TechRadar Gaming in comments published on December 6 that the studio chose early in development to make the people of Leonida far more varied in size and build. \"We decided early on that we wanted to really push the variation,\" he said.</p><p>That choice created a technical problem: animations had to be shared across very different bodies while still lining up at contact points, such as getting into vehicles or grappling in hand-to-hand fights. Tennant said the animators had to drop parts of the traditional approach and adopt new techniques, and Rockstar built a dedicated team to oversee the work, collaborating closely with the art and rigging departments. In an earlier part of the same interview, he said these methods also apply to Jason and Lucia.</p>",
+    "es": "<p>Mark Tennant, vicepresidente de animación de Rockstar, explicó a TechRadar Gaming en declaraciones publicadas el 6 de diciembre que el estudio decidió muy pronto que la gente de Leonida tendría tamaños y complexiones mucho más variados. Según él, querían llevar esa variedad al límite desde el principio.</p><p>Esa decisión trajo un reto técnico: las animaciones debían compartirse entre cuerpos muy distintos sin perder precisión en los puntos de contacto, como al subir a un vehículo o forcejear en una pelea cuerpo a cuerpo. Tennant contó que los animadores tuvieron que dejar parte del método tradicional y adoptar técnicas nuevas, y que Rockstar formó un equipo dedicado a supervisar su implementación junto a los departamentos de arte y rigging. En otra parte de la misma entrevista dijo que estos métodos también se aplican a Jason y Lucia.</p>",
+    "pt": "<p>Mark Tennant, vice-presidente de animação da Rockstar, contou ao TechRadar Gaming, em declarações publicadas em 6 de dezembro, que o estúdio decidiu logo no início que as pessoas de Leonida teriam tamanhos e tipos de corpo bem mais variados. Segundo ele, a ideia era levar essa variedade ao máximo desde cedo.</p><p>Essa escolha criou um desafio técnico: as animações precisavam ser compartilhadas entre corpos muito diferentes sem perder a precisão nos pontos de contato, como ao entrar em um veículo ou se agarrar em uma briga corpo a corpo. Tennant disse que os animadores tiveram de abandonar parte do método tradicional e adotar técnicas novas, e que a Rockstar montou uma equipe dedicada para supervisionar a implementação, em parceria com os setores de arte e rigging. Em outro trecho da mesma entrevista, ele afirmou que esses métodos também valem para Jason e Lucia.</p>"
+   }
+  },
+  {
+   "slug": "gta-6-trophy-data-under-10-percent-finished-chapter-4",
+   "date": "2026-12-05T12:00:00Z",
+   "cat": "gameplay",
+   "src": [
+    "fb_chapter4"
+   ],
+   "guide": "how-long-to-beat-gta-6",
+   "title": {
+    "en": "Trophy data: fewer than 1 in 10 tracked GTA 6 players have finished Chapter 4",
+    "es": "Datos de trofeos: menos de 1 de cada 10 jugadores rastreados de GTA 6 ha terminado el capítulo 4",
+    "pt": "Dados de troféus: menos de 1 em cada 10 jogadores monitorados de GTA 6 terminou o capítulo 4"
+   },
+   "body": {
+    "en": "<p>Two weeks after launch, most GTA 6 players are still a long way from the end of the story. Forbes, citing a December 3 report from Rockstar Report that combined PSNProfiles and TrueAchievements data, says fewer than 10% of more than 174,000 tracked players had completed Chapter 4, the second-to-last of the game's five chapters.</p><p>On PS5, 10.01% of 141,824 tracked PSNProfiles users had the Chapter 4 trophy, against 8% of 32,384 tracked Xbox players on TrueAchievements. These sites only see players who sign up, so the numbers are a sample, not an official figure from Rockstar. The writer points to side activities, police chases, unpredictable street fights and a huge map as reasons people are taking their time.</p>",
+    "es": "<p>Dos semanas después del lanzamiento, la mayoría de jugadores de GTA 6 sigue lejos del final de la historia. Forbes, citando un informe del 3 de diciembre de Rockstar Report que combina datos de PSNProfiles y TrueAchievements, afirma que menos del 10% de más de 174.000 jugadores rastreados había completado el capítulo 4, el penúltimo de los cinco que tiene el juego.</p><p>En PS5, el 10,01% de 141.824 usuarios de PSNProfiles tenía el trofeo del capítulo 4, frente al 8% de 32.384 jugadores de Xbox en TrueAchievements. Estas webs solo ven a quienes se registran, así que las cifras son una muestra, no un dato oficial de Rockstar. El autor atribuye el ritmo pausado a las actividades secundarias, las persecuciones policiales, las peleas callejeras impredecibles y el enorme mapa.</p>",
+    "pt": "<p>Duas semanas após o lançamento, a maioria dos jogadores de GTA 6 ainda está longe do fim da história. A Forbes, citando um relatório de 3 de dezembro do Rockstar Report que combina dados do PSNProfiles e do TrueAchievements, diz que menos de 10% de mais de 174 mil jogadores monitorados tinham concluído o capítulo 4, o penúltimo dos cinco capítulos do jogo.</p><p>No PS5, 10,01% de 141.824 usuários do PSNProfiles tinham o troféu do capítulo 4, contra 8% de 32.384 jogadores de Xbox no TrueAchievements. Esses sites só enxergam quem se cadastra, então os números são uma amostra, não um dado oficial da Rockstar. O autor aponta as atividades paralelas, as perseguições policiais, as brigas de rua imprevisíveis e o mapa gigante como motivos para o ritmo mais lento.</p>"
+   }
+  },
   {
    "slug": "pre-load-live",
    "date": "2026-11-10T14:00:00Z",
