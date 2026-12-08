@@ -343,9 +343,64 @@
   "fb_chapter4": [
    "Forbes: GTA 6 has been out for 2 weeks, and almost 90 percent of tracked players still haven't made it past the same point",
    "https://www.forbes.com/sites/brianmazique/2026/12/05/gta-6-has-been-out-for-2-weeks-and-almost-90-percent-of-tracked-players-still-havent-made-it-past-the-same-point/"
+  ],
+  "psls_dec8": [
+   "PlayStation LifeStyle: GTA 6 PS5 Update 1.003.001 Rolling Out, Patch Notes Released",
+   "https://www.playstationlifestyle.net/2026/12/08/gta-6-ps5-update-december-8-2026-patch-notes"
+  ],
+  "px_dec8": [
+   "Pure Xbox: GTA 6 Adds New December 8 Update On Xbox, Full Patch Notes Revealed",
+   "https://www.purexbox.com/news/2026/12/gta-6-adds-new-december-8-update-on-xbox-full-patch-notes-revealed"
+  ],
+  "bb_pv5": [
+   "Beebom: The Game Awards 2026 Players' Voice Finalists Are In, and GTA 6 Has Some Competition",
+   "https://beebom.com/the-game-awards-2026-players-voice-finalists/"
+  ],
+  "ig_pv30": [
+   "Insider Gaming: GTA 6 among The Game Awards Players' Voice nominees",
+   "https://insider-gaming.com/gta-6-game-awards-players-voice/"
   ]
  },
  "NEWS": [
+  {
+   "slug": "gta-6-december-8-update-1-003-001-mission-autosave-fixes",
+   "date": "2026-12-08T10:45:00Z",
+   "cat": "official",
+   "src": [
+    "psls_dec8",
+    "px_dec8"
+   ],
+   "guide": "gta-6-patch-notes",
+   "title": {
+    "en": "GTA 6's December 8 update fixes three missions and autosave problems",
+    "es": "La actualización del 8 de diciembre de GTA 6 arregla tres misiones y problemas de autoguardado",
+    "pt": "Atualização de 8 de dezembro de GTA 6 corrige três missões e problemas de salvamento automático"
+   },
+   "body": {
+    "en": "<p>Rockstar released another GTA 6 update on December 8 for PS5 and Xbox Series X|S. PlayStation LifeStyle lists the PS5 version as 1.003.001, a small download of under 1 GB that is rolling out in phases. On Xbox, Pure Xbox puts the download at about 1.77 GB.</p><p>It is a much shorter list than the big November 30 patch. The headline fixes target three missions: Fully Catered, Power Play and The Cartel Heist. The general fixes improve autosaves that were not working as expected and address heat haze graphics, merged or invisible player models, players getting stuck in Joey's Mod Shop, map clipping linked to the phone, Wanted levels, Store page tiles, pop-in of distant detail and in-game text in several languages.</p>",
+    "es": "<p>Rockstar lanzó otra actualización de GTA 6 el 8 de diciembre para PS5 y Xbox Series X|S. PlayStation LifeStyle identifica la versión de PS5 como 1.003.001, una descarga pequeña de menos de 1 GB que se distribuye por fases. En Xbox, Pure Xbox calcula la descarga en unos 1,77 GB.</p><p>La lista es mucho más corta que la del gran parche del 30 de noviembre. Los arreglos principales apuntan a tres misiones: Fully Catered, Power Play y The Cartel Heist. Los arreglos generales mejoran los autoguardados que no funcionaban bien y corrigen la distorsión por calor, modelos del jugador fusionados o invisibles, quedarse atascado en Joey's Mod Shop, atravesar el mapa por culpa del teléfono, niveles de búsqueda, las fichas de la tienda, la aparición repentina de detalles lejanos y textos del juego en varios idiomas.</p>",
+    "pt": "<p>A Rockstar lançou mais uma atualização de GTA 6 em 8 de dezembro para PS5 e Xbox Series X|S. O PlayStation LifeStyle identifica a versão de PS5 como 1.003.001, um download pequeno, com menos de 1 GB, liberado em etapas. No Xbox, o Pure Xbox calcula o download em cerca de 1,77 GB.</p><p>A lista é bem menor que a do grande patch de 30 de novembro. As correções principais miram três missões: Fully Catered, Power Play e The Cartel Heist. As correções gerais melhoram o salvamento automático, que não funcionava como deveria, e resolvem a distorção de calor, modelos do jogador fundidos ou invisíveis, jogadores presos na Joey's Mod Shop, atravessar o mapa por causa do celular, níveis de procurado, os blocos da loja, o surgimento repentino de detalhes distantes e textos do jogo em vários idiomas.</p>"
+   }
+  },
+  {
+   "slug": "gta-6-players-voice-final-five-the-game-awards-2026",
+   "date": "2026-12-07T20:00:00Z",
+   "cat": "industry",
+   "src": [
+    "bb_pv5",
+    "ig_pv30"
+   ],
+   "title": {
+    "en": "GTA 6 makes the final five for The Game Awards' fan-voted Players' Voice",
+    "es": "GTA 6 entra en los cinco finalistas del Players' Voice de The Game Awards, votado por los fans",
+    "pt": "GTA 6 está entre os cinco finalistas do Players' Voice do The Game Awards, votado pelos fãs"
+   },
+   "body": {
+    "en": "<p>The fan vote for The Game Awards' Players' Voice prize is down to its last round, and GTA 6 is still in it. According to Beebom, Geoff Keighley confirmed the final five on X: Grand Theft Auto VI, Pragmata, Resident Evil Requiem, The Legend of Zelda: Ocarina of Time and Wuthering Waves. Genshin Impact, which was in the earlier field of 30, did not make the cut.</p><p>Players' Voice is the only category decided entirely by fans. Voting on the final five runs on The Game Awards website until Wednesday, December 9, at 6 PM PST, and the winner will be named during the show on December 10 in Los Angeles. GTA 6 also has eight nominations in the jury-voted categories, the most of any 2026 game, per Insider Gaming.</p>",
+    "es": "<p>La votación de los fans para el premio Players' Voice de The Game Awards ya está en su última ronda, y GTA 6 sigue en ella. Según Beebom, Geoff Keighley confirmó en X los cinco finalistas: Grand Theft Auto VI, Pragmata, Resident Evil Requiem, The Legend of Zelda: Ocarina of Time y Wuthering Waves. Genshin Impact, que estaba entre los 30 de la fase anterior, se quedó fuera.</p><p>Players' Voice es la única categoría decidida por completo por los fans. La votación de los cinco finalistas sigue abierta en la web de The Game Awards hasta el miércoles 9 de diciembre a las 18:00 PST, y el ganador se anunciará durante la gala del 10 de diciembre en Los Ángeles. Según Insider Gaming, GTA 6 también suma ocho nominaciones en las categorías del jurado, más que cualquier otro juego de 2026.</p>",
+    "pt": "<p>A votação dos fãs para o prêmio Players' Voice do The Game Awards chegou à última rodada, e GTA 6 continua na disputa. Segundo o Beebom, Geoff Keighley confirmou no X os cinco finalistas: Grand Theft Auto VI, Pragmata, Resident Evil Requiem, The Legend of Zelda: Ocarina of Time e Wuthering Waves. Genshin Impact, que estava entre os 30 da fase anterior, ficou de fora.</p><p>O Players' Voice é a única categoria decidida inteiramente pelos fãs. A votação dos cinco finalistas fica aberta no site do The Game Awards até quarta-feira, 9 de dezembro, às 18h PST, e o vencedor será anunciado durante a cerimônia de 10 de dezembro, em Los Angeles. De acordo com o Insider Gaming, GTA 6 também tem oito indicações nas categorias do júri, mais do que qualquer outro jogo de 2026.</p>"
+   }
+  },
   {
    "slug": "rockstar-mark-tennant-gta-6-body-types-animation",
    "date": "2026-12-06T12:00:00Z",
