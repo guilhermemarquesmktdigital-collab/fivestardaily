@@ -359,6 +359,14 @@
   "ig_pv30": [
    "Insider Gaming: GTA 6 among The Game Awards Players' Voice nominees",
    "https://insider-gaming.com/gta-6-game-awards-players-voice/"
+  ],
+  "wc_samsung": [
+   "Windows Central: 'GTA 6' is live with Xbox Cloud Gaming on Samsung TVs, no console required",
+   "https://www.windowscentral.com/gaming/xbox/gta-6-is-live-with-xbox-cloud-gaming-on-samsung-tvs-no-console-required"
+  ],
+  "nbc_samsung": [
+   "Notebookcheck: GTA 6 now playable on Samsung Smart TVs, no PS5 or Xbox console required",
+   "https://www.notebookcheck.net/GTA-6-now-playable-on-Samsung-Smart-TVs-no-Sony-PS5-or-Xbox-console-required.1472002.0.html"
   ]
  },
  "NEWS": [
@@ -1271,6 +1279,25 @@
     "en": "<p>Emmy winner Stephen Root, who plays Brian Heder in GTA 6, told NBC's Today Show that he recorded around 15,000 lines of additional dialogue (ADR) for the role, as reported by GamesRadar+ on December 5. Brian is the small-time drug dealer and landlord who puts Jason to work early in the story and keeps turning up in later chapters.</p><p>Root explained that the volume comes from all the optional moments: players can join Brian for a drink at the bar, call him, or brush him off for another day, and each choice needs its own reply. He also joked that he ended up talking to himself, since \"you can actually call yourself on the phone.\" Root added that he has not played the game yet and plans to do so with his child once his press tour is over.</p>",
     "es": "<p>Stephen Root, ganador de un Emmy y actor de Brian Heder en GTA 6, contó en el programa Today de NBC que grabó unas 15.000 líneas de diálogo adicional (ADR) para el papel, según publicó GamesRadar+ el 5 de diciembre. Brian es el pequeño traficante y casero que pone a trabajar a Jason al principio de la historia y que sigue apareciendo en capítulos posteriores.</p><p>Root explicó que el volumen se debe a todos los momentos opcionales: el jugador puede tomar algo con Brian en el bar, llamarle o darle largas para otro día, y cada opción necesita su propia respuesta. También bromeó con que acabó hablando consigo mismo, ya que en el juego puedes llamarte a ti mismo por teléfono. Root añadió que aún no ha jugado y que piensa hacerlo con su hijo cuando termine la gira de prensa.</p>",
     "pt": "<p>Stephen Root, vencedor do Emmy e intérprete de Brian Heder em GTA 6, contou ao programa Today, da NBC, que gravou cerca de 15 mil falas de diálogo adicional (ADR) para o papel, segundo o GamesRadar+ em 5 de dezembro. Brian é o pequeno traficante e senhorio que coloca Jason para trabalhar no começo da história e continua aparecendo em capítulos seguintes.</p><p>Root explicou que o volume vem de todos os momentos opcionais: o jogador pode tomar um drinque com Brian no bar, ligar para ele ou dispensá-lo para outro dia, e cada escolha precisa de uma resposta própria. Ele também brincou que acabou conversando consigo mesmo, já que no jogo dá para ligar para você mesmo. Root disse ainda que não jogou e que pretende jogar com o filho quando terminar a turnê de divulgação.</p>"
+   }
+  },
+  {
+   "slug": "gta-6-xbox-cloud-gaming-samsung-smart-tvs-no-console",
+   "date": "2026-12-08T17:00:00Z",
+   "cat": "official",
+   "src": [
+    "wc_samsung",
+    "nbc_samsung"
+   ],
+   "title": {
+    "en": "GTA 6 now streams to Samsung Smart TVs through Xbox Cloud Gaming",
+    "es": "GTA 6 ya se puede jugar en televisores Samsung Smart TV con Xbox Cloud Gaming",
+    "pt": "GTA 6 agora roda em Smart TVs Samsung pelo Xbox Cloud Gaming"
+   },
+   "body": {
+    "en": "<p>Since December 8, GTA 6 can be played on supported Samsung Smart TVs without a console. Microsoft announced the change, and the game streams through the Xbox app inside Samsung Gaming Hub. At launch, Xbox had said cloud play would not cover TVs, so this is a real expansion.</p><p>According to Windows Central and Notebookcheck, you need a digital copy of the game bought through Xbox, an Xbox account and a Bluetooth controller. Samsung says the feature works on a selection of Smart TVs released after 2021 and recommends a connection of at least 20 Mbps over Ethernet or 5 GHz Wi-Fi. Cloud saves sync with Xbox Series consoles, and streaming counts against your monthly cloud playtime, which Game Pass caps at 15 hours.</p>",
+    "es": "<p>Desde el 8 de diciembre, GTA 6 se puede jugar en televisores Samsung Smart TV compatibles sin necesidad de consola. Microsoft anunció el cambio y el juego se transmite a través de la app de Xbox dentro de Samsung Gaming Hub. En el lanzamiento, Xbox había dicho que el juego en la nube no llegaría a televisores, así que es una ampliación real.</p><p>Según Windows Central y Notebookcheck, hace falta una copia digital comprada en la tienda de Xbox, una cuenta de Xbox y un mando Bluetooth. Samsung indica que funciona en una selección de Smart TV lanzados después de 2021 y recomienda una conexión de al menos 20 Mbps por cable Ethernet o wifi de 5 GHz. Las partidas en la nube se sincronizan con las consolas Xbox Series, y el streaming consume el tiempo mensual de juego en la nube, que Game Pass limita a 15 horas.</p>",
+    "pt": "<p>Desde 8 de dezembro, GTA 6 pode ser jogado em Smart TVs Samsung compatíveis sem console. A Microsoft anunciou a novidade, e o jogo é transmitido pelo app do Xbox dentro do Samsung Gaming Hub. No lançamento, o Xbox tinha dito que o jogo na nuvem não chegaria às TVs, então é uma expansão de verdade.</p><p>Segundo o Windows Central e o Notebookcheck, é preciso ter uma cópia digital comprada na loja do Xbox, uma conta Xbox e um controle Bluetooth. A Samsung informa que o recurso funciona em uma seleção de Smart TVs lançadas depois de 2021 e recomenda conexão de pelo menos 20 Mbps por cabo Ethernet ou Wi-Fi de 5 GHz. Os saves na nuvem sincronizam com os consoles Xbox Series, e o streaming consome o tempo mensal de jogo na nuvem, que o Game Pass limita a 15 horas.</p>"
    }
   }
  ]
