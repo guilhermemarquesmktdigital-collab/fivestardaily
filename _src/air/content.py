@@ -7,6 +7,8 @@ S = {
  'ps_preload': ['PlayStation Blog: Pre-load Grand Theft Auto VI on PS5 starting today', 'https://blog.playstation.com/?p=425567'],
  'ps_features': ['PlayStation Blog: Grand Theft Auto VI plays best on PS5 November 19', 'https://blog.playstation.com/2026/06/24/grand-theft-auto-vi-plays-best-on-ps5-november-19/'],
  'wc_cloud': ['Windows Central: GTA 6 will be playable on Xbox Cloud Gaming, with a few catches', 'https://www.windowscentral.com/gaming/xbox/grand-theft-auto-6-will-be-playable-on-xbox-cloud-gaming-but-there-are-a-few-catches'],
+ 'wc_samsung_tv': ["Windows Central: 'GTA 6' is live with Xbox Cloud Gaming on Samsung TVs, no console required", 'https://www.windowscentral.com/gaming/xbox/gta-6-is-live-with-xbox-cloud-gaming-on-samsung-tvs-no-console-required'],
+ 'nbc_samsung_tv': ['Notebookcheck: GTA 6 now playable on Samsung Smart TVs, no console required', 'https://www.notebookcheck.net/GTA-6-now-playable-on-Samsung-Smart-TVs-no-Sony-PS5-or-Xbox-console-required.1472002.0.html'],
  'push_code': ['Push Square: GTA 6 physical edition is a code in the box', 'https://www.pushsquare.com/news/2026/06/gta-6-physical-edition-doesnt-come-with-discs-its-a-code-in-the-box'],
  'wikily': ['Wikily: GTA 6 trailers', 'https://wikily.gg/gta-6/trailers'],
  'gtaintel_t': ['GTAintel: GTA 6 Trailer 1 vs Trailer 2', 'https://gtaintel.com/news/gta-6-trailer-1-vs-trailer-2-differences'],
@@ -14,7 +16,7 @@ S = {
 }
 
 GUIDES = [
- {'slug': 'release-date', 'cat': 'start', 'mins': 3, 'src': ['ps_preload', 'wc_cloud', 'rs_preload'],
+ {'slug': 'release-date', 'cat': 'start', 'mins': 3, 'upd': '2026-12-09', 'src': ['ps_preload', 'wc_cloud', 'wc_samsung_tv', 'nbc_samsung_tv', 'rs_preload'],
   'title': {'en': 'GTA 6 release date: out now (Nov 19, 2026), editions and platforms', 'es': 'Fecha de GTA 6: ya salió (19 nov 2026), ediciones y plataformas', 'pt': 'Data de GTA 6: já saiu (19 nov 2026), edições e plataformas'},
   'lede': {'en': 'GTA 6 released November 19, 2026 on PS5 and Xbox Series X|S. Unlock time, editions, file size (about 212 GB on PS5, 234 GB on Xbox) and what is confirmed.',
            'es': 'GTA 6 salió el 19 de noviembre de 2026 en PS5 y Xbox Series X|S. Fecha, plataformas, tamaño y lo confirmado.',
@@ -23,19 +25,19 @@ GUIDES = [
    'en': """<p><strong>Quick answer:</strong> GTA 6 launched on November 19, 2026. On PS5 it unlocked at midnight in your own time zone, so for most people that is the night of November 18 going into the 19th. Free space needed: about 212 GB on PS5 and 234 GB on Xbox Series X|S.</p>
 <h2>The date</h2><p>Grand Theft Auto VI launches on <strong>Thursday, November 19, 2026</strong>.</p>
 <h2>Platforms</h2><ul><li><strong>PlayStation 5</strong> and <strong>PS5 Pro</strong></li><li><strong>Xbox Series X|S</strong></li><li><strong>Xbox One and Xbox Series X|S through Xbox Cloud Gaming</strong>, from launch day</li></ul>
-<p>Cloud play on Xbox does not include PC, mobile or TV devices, and it runs at Xbox Series S settings. Rockstar has not announced a PC version.</p>
+<p>Cloud play on Xbox runs at Xbox Series S settings. At launch it did not cover TVs, but since December 8, 2026 the game also streams to supported Samsung Smart TVs (models released after 2021) through the Xbox app in Samsung Gaming Hub, with a digital copy bought through Xbox and a Bluetooth controller. PC and mobile are still not included, and Rockstar has not announced a PC version.</p>
 <h2>What time it unlocks</h2><p>On PS5 the game unlocks at <strong>midnight local time</strong> in each country. New Zealand goes first, and the rest of the world follows as midnight reaches each time zone. If you are on Xbox, check the store page on your console for your local unlock time.</p>
 <h2>Our tip</h2><p>Pre-load now, so launch night is only about the unlock and not a 200 GB download. Our pre-load guide shows how.</p>""",
    'es': """<p><strong>Respuesta rápida:</strong> GTA 6 sale el 19 de noviembre de 2026. En PS5 se desbloquea a la medianoche de tu propia zona horaria, así que para la mayoría es la noche del 18 hacia el 19. Espacio libre necesario: unos 212 GB en PS5 y 234 GB en Xbox Series X|S.</p>
 <h2>La fecha</h2><p>Grand Theft Auto VI sale el <strong>jueves 19 de noviembre de 2026</strong>.</p>
 <h2>Plataformas</h2><ul><li><strong>PlayStation 5</strong> y <strong>PS5 Pro</strong></li><li><strong>Xbox Series X|S</strong></li><li><strong>Xbox One y Xbox Series X|S mediante Xbox Cloud Gaming</strong>, desde el día del lanzamiento</li></ul>
-<p>El juego en la nube de Xbox no incluye PC, móviles ni televisores, y funciona con los ajustes de Xbox Series S. Rockstar no ha anunciado una versión para PC.</p>
+<p>El juego en la nube de Xbox funciona con los ajustes de Xbox Series S. En el lanzamiento no incluía televisores, pero desde el 8 de diciembre de 2026 el juego también se transmite a Samsung Smart TV compatibles (modelos posteriores a 2021) mediante la app de Xbox en Samsung Gaming Hub, con una copia digital comprada en Xbox y un mando Bluetooth. PC y móviles siguen sin estar incluidos, y Rockstar no ha anunciado una versión para PC.</p>
 <h2>A qué hora se desbloquea</h2><p>En PS5 el juego se desbloquea a la <strong>medianoche local</strong> de cada país. Nueva Zelanda es la primera y el resto del mundo sigue a medida que llega la medianoche a cada zona horaria. En Xbox, revisa la página de la tienda en tu consola para ver tu hora local.</p>
 <h2>Nuestro consejo</h2><p>Haz la precarga ya, así la noche del lanzamiento solo esperas el desbloqueo y no una descarga de 200 GB. Nuestra guía de precarga explica cómo.</p>""",
    'pt': """<p><strong>Resposta rápida:</strong> GTA 6 sai em 19 de novembro de 2026. No PS5 libera à meia-noite do seu próprio fuso, então para a maioria é a noite do dia 18 para o 19. Espaço livre necessário: cerca de 212 GB no PS5 e 234 GB no Xbox Series X|S.</p>
 <h2>A data</h2><p>Grand Theft Auto VI chega na <strong>quinta-feira, 19 de novembro de 2026</strong>.</p>
 <h2>Plataformas</h2><ul><li><strong>PlayStation 5</strong> e <strong>PS5 Pro</strong></li><li><strong>Xbox Series X|S</strong></li><li><strong>Xbox One e Xbox Series X|S pelo Xbox Cloud Gaming</strong>, desde o dia do lançamento</li></ul>
-<p>O jogo na nuvem do Xbox não inclui PC, celular nem TV, e roda com as configurações do Xbox Series S. A Rockstar não anunciou versão para PC.</p>
+<p>O jogo na nuvem do Xbox roda com as configurações do Xbox Series S. No lançamento não incluía TVs, mas desde 8 de dezembro de 2026 o jogo também é transmitido para Smart TVs Samsung compatíveis (modelos lançados depois de 2021) pelo app do Xbox no Samsung Gaming Hub, com uma cópia digital comprada no Xbox e um controle Bluetooth. PC e celular continuam de fora, e a Rockstar não anunciou versão para PC.</p>
 <h2>Que horas libera</h2><p>No PS5 o jogo libera à <strong>meia-noite no horário local</strong> de cada país. A Nova Zelândia é a primeira, e o resto do mundo vem em seguida conforme a meia-noite chega em cada fuso. No Xbox, confira a página da loja no seu console para ver o horário local.</p>
 <h2>Nossa dica</h2><p>Faça o pre-load agora, assim na noite do lançamento você só espera liberar e não um download de 200 GB. O nosso guia de pre-load mostra como.</p>"""}},
  {'slug': 'pre-load', 'cat': 'start', 'mins': 3, 'src': ['rs_preload', 'ps_preload', 'push_code'],
