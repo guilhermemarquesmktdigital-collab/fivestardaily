@@ -367,6 +367,18 @@
   "nbc_samsung": [
    "Notebookcheck: GTA 6 now playable on Samsung Smart TVs, no PS5 or Xbox console required",
    "https://www.notebookcheck.net/GTA-6-now-playable-on-Samsung-Smart-TVs-no-Sony-PS5-or-Xbox-console-required.1472002.0.html"
+  ],
+  "bafta_ll27": [
+   "BAFTA: BAFTA announces 2027 BAFTA Games Awards Longlist",
+   "https://www.bafta.org/media-centre/press-releases/2027-games-awards-longlist/"
+  ],
+  "gr_bafta27": [
+   "Game Rant: BAFTA Announces 2027 Games Awards Longlist, GTA 6 Gets 12 Nominations",
+   "https://gamerant.com/bafta-2027-games-awards-longlist-gta-6-nominations/"
+  ],
+  "psb_nov26": [
+   "PlayStation Blog: PlayStation Store: November 2026's top downloads",
+   "https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/"
   ]
  },
  "NEWS": [
@@ -1298,6 +1310,45 @@
     "en": "<p>Since December 8, GTA 6 can be played on supported Samsung Smart TVs without a console. Microsoft announced the change, and the game streams through the Xbox app inside Samsung Gaming Hub. At launch, Xbox had said cloud play would not cover TVs, so this is a real expansion.</p><p>According to Windows Central and Notebookcheck, you need a digital copy of the game bought through Xbox, an Xbox account and a Bluetooth controller. Samsung says the feature works on a selection of Smart TVs released after 2021 and recommends a connection of at least 20 Mbps over Ethernet or 5 GHz Wi-Fi. Cloud saves sync with Xbox Series consoles, and streaming counts against your monthly cloud playtime, which Game Pass caps at 15 hours.</p>",
     "es": "<p>Desde el 8 de diciembre, GTA 6 se puede jugar en televisores Samsung Smart TV compatibles sin necesidad de consola. Microsoft anunció el cambio y el juego se transmite a través de la app de Xbox dentro de Samsung Gaming Hub. En el lanzamiento, Xbox había dicho que el juego en la nube no llegaría a televisores, así que es una ampliación real.</p><p>Según Windows Central y Notebookcheck, hace falta una copia digital comprada en la tienda de Xbox, una cuenta de Xbox y un mando Bluetooth. Samsung indica que funciona en una selección de Smart TV lanzados después de 2021 y recomienda una conexión de al menos 20 Mbps por cable Ethernet o wifi de 5 GHz. Las partidas en la nube se sincronizan con las consolas Xbox Series, y el streaming consume el tiempo mensual de juego en la nube, que Game Pass limita a 15 horas.</p>",
     "pt": "<p>Desde 8 de dezembro, GTA 6 pode ser jogado em Smart TVs Samsung compatíveis sem console. A Microsoft anunciou a novidade, e o jogo é transmitido pelo app do Xbox dentro do Samsung Gaming Hub. No lançamento, o Xbox tinha dito que o jogo na nuvem não chegaria às TVs, então é uma expansão de verdade.</p><p>Segundo o Windows Central e o Notebookcheck, é preciso ter uma cópia digital comprada na loja do Xbox, uma conta Xbox e um controle Bluetooth. A Samsung informa que o recurso funciona em uma seleção de Smart TVs lançadas depois de 2021 e recomenda conexão de pelo menos 20 Mbps por cabo Ethernet ou Wi-Fi de 5 GHz. Os saves na nuvem sincronizam com os consoles Xbox Series, e o streaming consome o tempo mensal de jogo na nuvem, que o Game Pass limita a 15 horas.</p>"
+   }
+  },
+  {
+   "slug": "bafta-2027-games-awards-longlist-gta-6-11-categories",
+   "date": "2026-12-08T18:00:00Z",
+   "cat": "industry",
+   "src": [
+    "bafta_ll27",
+    "gr_bafta27"
+   ],
+   "guide": "jason-and-lucia",
+   "title": {
+    "en": "GTA 6 lands on the 2027 BAFTA Games Awards longlist in 11 categories",
+    "es": "GTA 6 entra en la lista larga de los BAFTA Games Awards 2027 en 11 categorías",
+    "pt": "GTA 6 entra na lista longa do BAFTA Games Awards 2027 em 11 categorias"
+   },
+   "body": {
+    "en": "<p>BAFTA has published the longlist for its 2027 Games Awards, and Grand Theft Auto VI is on it, including in Best Game. The academy says more than 1,700 of its members picked 60 titles from 252 eligible games released between November 15, 2025 and November 19, 2026, the day GTA 6 came out. Game Rant counts GTA 6 in 11 categories, from Animation and Music to Narrative and British Game, with both Dylan Rourke (Jason) and Manni L. Perez (Lucia) listed for Performer in a Leading Role.</p><p>A longlist is not a nomination yet. Other Best Game contenders include 007 First Light, Forza Horizon 6 and Resident Evil Requiem. BAFTA members vote on the Best Game and British Game nominations in February 2027, and the winners will be revealed at the ceremony on Wednesday, April 14, 2027.</p>",
+    "es": "<p>La BAFTA ha publicado la lista larga de sus Games Awards 2027, y Grand Theft Auto VI está en ella, también en Mejor Juego. La academia explica que más de 1.700 de sus miembros eligieron 60 títulos entre 252 juegos elegibles lanzados entre el 15 de noviembre de 2025 y el 19 de noviembre de 2026, el día en que salió GTA 6. Game Rant cuenta a GTA 6 en 11 categorías, desde Animación y Música hasta Narrativa y Juego Británico, con Dylan Rourke (Jason) y Manni L. Perez (Lucia) incluidos en Intérprete Principal.</p><p>Estar en la lista larga todavía no es una nominación. Entre los otros aspirantes a Mejor Juego están 007 First Light, Forza Horizon 6 y Resident Evil Requiem. Los miembros de la BAFTA votarán las nominaciones a Mejor Juego y Juego Británico en febrero de 2027, y los ganadores se anunciarán en la gala del miércoles 14 de abril de 2027.</p>",
+    "pt": "<p>A BAFTA publicou a lista longa do seu Games Awards 2027, e Grand Theft Auto VI está nela, inclusive em Melhor Jogo. A academia diz que mais de 1.700 membros escolheram 60 títulos entre 252 jogos elegíveis lançados entre 15 de novembro de 2025 e 19 de novembro de 2026, o dia do lançamento de GTA 6. O Game Rant conta GTA 6 em 11 categorias, de Animação e Música a Narrativa e Jogo Britânico, com Dylan Rourke (Jason) e Manni L. Perez (Lucia) listados em Atuação Principal.</p><p>Lista longa ainda não é indicação. Entre os outros candidatos a Melhor Jogo estão 007 First Light, Forza Horizon 6 e Resident Evil Requiem. Os membros da BAFTA votam as indicações de Melhor Jogo e Jogo Britânico em fevereiro de 2027, e os vencedores serão revelados na cerimônia de quarta-feira, 14 de abril de 2027.</p>"
+   }
+  },
+  {
+   "slug": "playstation-store-november-2026-top-downloads-gta-6-no-1",
+   "date": "2026-12-07T17:00:00Z",
+   "cat": "industry",
+   "src": [
+    "psb_nov26"
+   ],
+   "guide": "editions",
+   "title": {
+    "en": "GTA 6 was the most downloaded PS5 game on PlayStation Store in November",
+    "es": "GTA 6 fue el juego de PS5 más descargado en PlayStation Store en noviembre",
+    "pt": "GTA 6 foi o jogo de PS5 mais baixado na PlayStation Store em novembro"
+   },
+   "body": {
+    "en": "<p>Sony's monthly PlayStation Store chart for November 2026 puts Grand Theft Auto VI at No. 1 among PS5 downloads in both the US and Canada and in Europe. That is with only the last 12 days of the month on sale, since the game launched on November 19. Call of Duty: Modern Warfare 4 and EA Sports FC 27 filled the next two spots in both regions, in a different order.</p><p>Rockstar still shows up on the PS4 side too: Red Dead Redemption 2 topped the PS4 chart in both regions. GTA 6 itself is PS5 and Xbox Series X|S only, so it does not appear on the PS4 or free-to-play lists. The PlayStation Blog chart ranks downloads, not total sales, and Sony did not share any download numbers.</p>",
+    "es": "<p>La lista mensual de PlayStation Store de noviembre de 2026 sitúa a Grand Theft Auto VI en el n.º 1 de descargas de PS5 tanto en Estados Unidos y Canadá como en Europa. Y lo hizo con solo los últimos 12 días del mes a la venta, ya que el juego salió el 19 de noviembre. Call of Duty: Modern Warfare 4 y EA Sports FC 27 ocuparon los dos puestos siguientes en ambas regiones, en distinto orden.</p><p>Rockstar también aparece en PS4: Red Dead Redemption 2 encabezó la lista de PS4 en las dos regiones. GTA 6 solo está en PS5 y Xbox Series X|S, así que no figura en las listas de PS4 ni de juegos gratuitos. El ranking del PlayStation Blog mide descargas, no ventas totales, y Sony no compartió cifras.</p>",
+    "pt": "<p>A lista mensal da PlayStation Store de novembro de 2026 coloca Grand Theft Auto VI em 1º lugar nos downloads de PS5 tanto nos Estados Unidos e Canadá quanto na Europa. E isso com só os últimos 12 dias do mês à venda, já que o jogo saiu em 19 de novembro. Call of Duty: Modern Warfare 4 e EA Sports FC 27 ficaram com as duas posições seguintes nas duas regiões, em ordens diferentes.</p><p>A Rockstar também aparece no PS4: Red Dead Redemption 2 liderou a lista de PS4 nas duas regiões. GTA 6 é exclusivo de PS5 e Xbox Series X|S, então não aparece nas listas de PS4 nem de jogos gratuitos. O ranking do PlayStation Blog mede downloads, não vendas totais, e a Sony não divulgou números.</p>"
    }
   }
  ]
