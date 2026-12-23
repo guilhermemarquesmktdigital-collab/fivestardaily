@@ -2,6 +2,7 @@
 usage: python3 gensite.py <out_dir> <base_path> <origin> [noindex]
 """
 import json, os, re, shutil, sys, html
+from hubs import HUBS
 SC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 import datetime; TODAY = datetime.date.today().isoformat()
 out, base, origin = sys.argv[1], sys.argv[2], sys.argv[3].rstrip('/')
@@ -132,6 +133,18 @@ def page_html(path, title, desc, robots_noindex=False, lang='en'):
             _intro += '<p><a href="%snews/%s/"><b>%s</b></a> - %s</p>' % (base, n['slug'], html.escape(n['title']['en']), _fp.group(1) if _fp else '')
         _intro += '</section>'
         s = s.replace('__INTRO__', _intro)
+    elif path in HUBS or path in ('news', 'guides'):
+        s = s.replace('__LATEST__', '')
+        if path in HUBS:
+            _h2, _body = HUBS[path]
+            _hub = '<section class="sp" aria-label="%s"><h2>%s</h2>%s</section>' % (html.escape(_h2), html.escape(_h2), _body.replace('href="/', 'href="' + base))
+        elif path == 'news':
+            _items = ''.join('<li><a href="%snews/%s/"><b>%s</b></a> <small>%s</small></li>' % (base, n['slug'], html.escape(n['title']['en']), n['date'][:10]) for n in sorted(C['NEWS'], key=lambda n: n['date'], reverse=True))
+            _hub = '<section class="sp" aria-label="About Five Star Daily news"><h2>How we write the GTA 6 news</h2><p>Every story here is a short article in our own words, not a copy of a headline. For each item we read at least two sources, explain what happened, give the numbers that matter, add the background you need to understand it, and separate what is confirmed from what is only reported. The original outlet is always linked at the bottom so you can check us. Stories come in English, Spanish and Portuguese, and we do not publish leaks as facts. New items go up every day, and older ones stay available below.</p><h2>All GTA 6 news</h2><ul>%s</ul></section>' % _items
+        else:
+            _items = ''.join('<li><a href="%sguides/%s/"><b>%s</b></a>: %s</li>' % (base, g['slug'], html.escape(g['title']['en']), html.escape(g['lede']['en'])) for g in C['GUIDES'])
+            _hub = '<section class="sp" aria-label="About our GTA 6 guides"><h2>GTA 6 guides written by Five Star Daily</h2><p>Our guides answer the questions players keep asking: when the game came out and on what, how to pre-load it, what the story and the cast are, how combat, police and cars work, what there is to do in Leonida, and which edition to buy. Each guide cites the sources it uses, keeps official information apart from rumors, and is updated when Rockstar or the platforms change something. Pick a topic below or start with the release date guide.</p><ul>%s</ul></section>' % _items
+        s = s.replace('__INTRO__', _hub)
     else:
         s = s.replace('__LATEST__', '').replace('__INTRO__', '')
     if path == '':
