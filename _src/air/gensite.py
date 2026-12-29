@@ -166,6 +166,7 @@ os.makedirs(out + '/img', exist_ok=True)
 for n in ['island', 'water', 'rocks']:
     shutil.copy(f'{SC}/fsd/img/{n}.webp', f'{out}/img/{n}.webp')
 shutil.copy(f'{SC}/fsd/img/leonida-map.jpg', f'{out}/img/leonida-map.jpg')
+shutil.copy(f'{SC}/fsd/img/mandy-pic.jpg', f'{out}/img/mandy-pic.jpg')
 os.makedirs(out + '/img/og', exist_ok=True)
 for f in os.listdir(f'{SC}/air/og'):
     shutil.copy(f'{SC}/air/og/{f}', f'{out}/img/og/{f}')
